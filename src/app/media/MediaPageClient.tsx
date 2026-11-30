@@ -134,7 +134,6 @@ export default function MediaPage() {
           <div className="mb-6 flex flex-col md:flex-row items-center justify-between gap-4">
             <div className="social-media">
               <a className="social-pill" href="https://www.facebook.com/SaggeseAndAssociates" target="_blank" rel="noreferrer">Facebook</a>
-              <a className="social-pill" href="https://twitter.com/maxlawnv" target="_blank" rel="noreferrer">Twitter</a>
               <a className="social-pill" href="https://www.linkedin.com/in/marc-saggese-4a84a34b/" target="_blank" rel="noreferrer">LinkedIn</a>
               <a className="social-pill" href="https://www.avvo.com/attorneys/89101-nv-marc-saggese-563159.html" target="_blank" rel="noreferrer">Avvo</a>
             </div>

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from 'next/link';
+import CaseTopicLink from './CaseTopicLink';
 import {
   CRIMINAL_DEFENSE_CASE_TYPES,
   PERSONAL_INJURY_CASE_TYPES,
@@ -8,7 +9,6 @@ import {
 } from '../../lib/constants';
 
 export default function PracticeCardsLite() {
-  const topicHref = (topic: CaseTopic) => topic.href || `/contact?case=${encodeURIComponent(topic.label)}`;
   const injuryPreview = PERSONAL_INJURY_CASE_TYPES.slice(0, 5);
   const defensePreview = CRIMINAL_DEFENSE_CASE_TYPES.slice(0, 4);
 
@@ -20,9 +20,7 @@ export default function PracticeCardsLite() {
       <ul className="mt-2 space-y-1 text-base text-white/70">
         {topics.map(topic => (
           <li key={topic.label}>
-            <Link href={topicHref(topic)} className="hover:text-[#d4af37]">
-              {topic.label}
-            </Link>
+            <CaseTopicLink topic={topic} className="hover:text-[#d4af37]" />
           </li>
         ))}
       </ul>
@@ -32,9 +30,7 @@ export default function PracticeCardsLite() {
           <ul className="mt-3 space-y-1.5">
             {allTopics.slice(topics.length).map(topic => (
               <li key={topic.label}>
-                <Link href={topicHref(topic)} className="hover:text-[#d4af37]">
-                  {topic.label}
-                </Link>
+                <CaseTopicLink topic={topic} className="hover:text-[#d4af37]" />
               </li>
             ))}
           </ul>

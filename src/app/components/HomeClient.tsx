@@ -21,6 +21,7 @@ import {
   type CaseTopic,
 } from '../../lib/constants';
 import { useLiteMode } from './LiteModeContext';
+import CaseTopicLink from './CaseTopicLink';
 import PracticeCardsLite from './PracticeCardsLite';
 import AwardsSectionLite from './AwardsSectionLite';
 import AboutSectionLite from './AboutSectionLite';
@@ -28,8 +29,6 @@ import HeroMediaLite from './HeroMediaLite';
 import ContactSectionLite from './ContactSectionLite';
 
 const ContactSectionClient = dynamic(() => import('./ContactSectionClient'), { ssr: false, loading: () => <div className="rounded-2xl border border-white/10 bg-white/5 p-8 text-center text-sm text-white/60">Loading…</div> });
-
-const topicHref = (topic: CaseTopic) => topic.href || `/contact?case=${encodeURIComponent(topic.label)}`;
 
 const Section: React.FC<React.PropsWithChildren<{ id?: string; className?: string }>> = ({ id, className, children }) => (
   <section id={id} data-mobile-chunk className={`mx-auto w-full max-w-7xl px-4 md:px-6 ${className||''}`}>
@@ -52,7 +51,7 @@ const TopicsAccordion: React.FC<{ title: string; topics: CaseTopic[] }> = ({ tit
     <ul className="mt-3 grid grid-cols-1 gap-2">
       {topics.map((topic, idx) => (
         <li key={`${topic.label}-${idx}`}>
-          <Link href={topicHref(topic)} className="block rounded-lg px-3 py-2 text-sm hover:bg-white/5">{topic.label}</Link>
+          <CaseTopicLink topic={topic} className="block rounded-lg px-3 py-2 text-sm hover:bg-white/5" />
         </li>
       ))}
     </ul>

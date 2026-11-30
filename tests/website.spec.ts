@@ -201,6 +201,19 @@ test('the main navigation opens Resources and About and the footer link to Media
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 });
 
+test('homepage topics without their own page link directly to the consultation form', async ({ page, isMobile }) => {
+  await page.addInitScript(() => localStorage.setItem('maxlaw-cookie-consent', 'rejected'));
+  await page.goto('/');
+  if (!isMobile) await page.getByText('See Accident Topics', { exact: true }).click();
+
+  const consultation = page.getByRole('link', { name: 'Bicycle Accident (consultation)', exact: true });
+  await expect(consultation).toHaveAttribute('href', '/contact');
+  await expect(page.locator('main a[href^="/contact?case="]')).toHaveCount(0);
+  await consultation.click();
+  await expect(page).toHaveURL(/\/contact$/);
+  await expect(page.getByRole('form', { name: 'Free consultation form' })).toBeVisible();
+});
+
 test('practice directory links to every retained criminal service', async ({ page }) => {
   await page.goto('/practice');
   const slugs = ['bad-checks', 'burglary', 'domestic-violence', 'drugs', 'dui', 'forgery', 'juvenile-crimes', 'larceny', 'murder', 'prostitution', 'record-sealing', 'sexual-assault', 'theft'];

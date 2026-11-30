@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { FIRM_PHONE_DISPLAY, FIRM_PHONE_E164 } from "../../lib/constants";
+import { FIRM_NAME, FIRM_PHONE_DISPLAY, FIRM_PHONE_E164 } from "../../lib/constants";
 import PrimaryMenu, { primaryNavLinks } from "./PrimaryMenu";
 
 export default function Navbar() {
@@ -14,8 +14,7 @@ export default function Navbar() {
             <Image
               src="/2026logo-sharp.png"
               sizes="(min-width: 768px) 162px, 130px"
-              alt=""
-              aria-hidden="true"
+              alt={`${FIRM_NAME} homepage`}
               width={300}
               height={100}
               fetchPriority="low"
@@ -24,7 +23,6 @@ export default function Navbar() {
               className="aspect-[3/1] h-8 w-auto object-contain scale-[1.35] md:h-10"
             />
           </span>
-          <span className="sr-only">The Law Offices of Saggese & Associates</span>
         </Link>
 
         <div className="hidden items-center gap-5 lg:flex xl:gap-7 font-[var(--font-inter)]">

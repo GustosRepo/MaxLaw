@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import React from 'react';
-import { FIRM_PHONE_DISPLAY, FIRM_PHONE_E164 } from '../../lib/constants';
+import { FIRM_NAME, FIRM_PHONE_DISPLAY, FIRM_PHONE_E164 } from '../../lib/constants';
 import PrimaryMenu from './PrimaryMenu';
 
 export default function LiteNavbar() {
@@ -14,8 +14,7 @@ export default function LiteNavbar() {
           <Image
             src="/2026logo-sharp.png"
             sizes="(min-width: 768px) 162px, 130px"
-            alt=""
-            aria-hidden="true"
+            alt={`${FIRM_NAME} homepage`}
             width={300}
             height={100}
             loading="eager"
@@ -23,7 +22,6 @@ export default function LiteNavbar() {
             decoding="async"
             className="aspect-[3/1] h-8 w-auto max-w-[42vw] object-contain scale-[1.35]"
           />
-          <span className="sr-only">The Law Offices of Saggese & Associates</span>
         </Link>
         <nav aria-label="Main navigation" className="flex min-w-0 flex-shrink items-center justify-end gap-2 text-sm font-semibold text-white/80 sm:gap-3">
           <Link href="/practice" className="hidden hover:text-[#d4af37] sm:inline">Practice</Link>

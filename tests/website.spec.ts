@@ -198,6 +198,9 @@ test('main pages render without overflow, duplicate headings, nested main or bro
 
 test('the main navigation opens Resources and About and the footer link to Media', async ({ page, isMobile }) => {
   await page.goto('/about');
+  const homeLink = page.getByRole('banner').getByRole('link', { name: 'The Law Offices of Saggese & Associates homepage', exact: true });
+  await expect(homeLink).toHaveAttribute('href', '/');
+  await expect(homeLink.locator('img')).toHaveAttribute('alt', 'The Law Offices of Saggese & Associates homepage');
   const mainNav = page.getByRole('navigation', { name: 'Main navigation' });
   const resources = mainNav.getByRole('link', { name: 'Resources', exact: true });
   const media = { name: 'Media & Press', exact: true };

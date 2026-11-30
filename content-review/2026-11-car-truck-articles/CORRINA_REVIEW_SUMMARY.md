@@ -23,7 +23,7 @@ Follow with **the crash report guide (01)** and **the medical bills guide (02)**
 | Draft | Purpose | Principal authorities referenced |
 | --- | --- | --- |
 | [01 — How to Get a Las Vegas Car Accident Report](01-las-vegas-car-accident-report.md) | Help readers identify the investigating agency, request records and distinguish that task from DMV reporting. | NRS 484E.070 and related Chapter 484E duties; official DMV SR-1 and LVMPD/NHP/Henderson/North Las Vegas records guidance |
-| [02 — Who Pays Medical Bills After a Nevada Car Accident?](02-nevada-car-accident-medical-bills.md) | Explain payment questions during treatment, purchased benefits, billing records and possible repayment without duplicating the settlement-proceeds page. | NRS 687B.145(2)–(3); NRS 690B.020; CMS guidance under 42 U.S.C. § 1395y(b) |
+| [02 — Who Pays Medical Bills After a Nevada Car Accident?](02-nevada-car-accident-medical-bills.md) | Help readers reconcile bills and insurance responses while a crash claim is pending. Revised and source-checked November 30, 2026. | NRS 449A.159, 687B.145, 690B.020 and 439B.2841; 2025 AB 343; UMC billing guidance; CMS guidance under 42 U.S.C. § 1395y(b) |
 | [03 — What Evidence Matters After a Las Vegas Truck Accident?](03-las-vegas-truck-accident-evidence.md) | Explain record types, possible custodians, retention categories and lawful preservation/production distinctions. | NRS 706.171/NAC 706.2472; 49 CFR 395.8, 395.22, 396.3 and 390.15; NRCP 34, 37(e), 45 |
 | [04 — Who May Be Liable After a Nevada Truck Accident?](04-nevada-truck-accident-liability.md) | Explain why driver, carrier, maintenance, loading and product roles may warrant investigation without presuming liability. | NRS 41.130/.141 and 11.190; Nevada carrier framework; 49 CFR 390.11, 391.11, 396.3, 393.100, 395.3, 392.3 and 387.9 |
 | [05 — Rental Car Accident in Las Vegas: Insurance and Next Steps](05-las-vegas-rental-car-accidents.md) | Help renters, passengers and people hit by rentals organize coverage documents, demands and visitor questions. | NRS 482.305, .3153, .3155, .31555; 49 U.S.C. § 30106; NRS Chapter 484E, 14.070 and 11.190 |
@@ -56,7 +56,7 @@ Decision: ☐ Revise ☐ Hold ☐ Approve for next-phase planning. Reviewer/date
 
 ## Article 02 — review questions and checklist
 
-Confirm offer versus purchased coverage, the limited UM/UIM discussion, billing/payment-arrangement wording and Medicare-specific repayment treatment. Review the older insurance column for overlap. No specific provider-lien, Medicaid, ERISA or workers’ compensation priority rule has been asserted. Verify the firm’s secure intake and medical-documentation description.
+Confirm the MedPay offer and UM/UIM wording, Nevada’s hospital billing and medical debt collection rules, and Medicare reporting and recovery. Review the older insurance column for overlap and verify the firm’s consultation description.
 
 - [ ] Corrina’s editorial and firm-service review completed; edits recorded.
 - [ ] Marc’s legal review completed for benefits, billing and reimbursement language.

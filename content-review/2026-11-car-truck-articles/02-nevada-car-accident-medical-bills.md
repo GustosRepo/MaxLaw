@@ -1,130 +1,97 @@
-**Review status:** Complete draft for Corrina, Marc Saggese’s assistant. Not reviewed or approved by Corrina or Marc. Nothing has been published.
+**Review status** — Max Law authorized publication after research and source verification. No individual author or attorney reviewer credit is assigned.
 
-## SEO metadata — review only
+## SEO metadata for review
 
 | Field | Proposed value |
 | --- | --- |
 | SEO title | Who Pays Medical Bills After a Nevada Car Accident? |
-| Meta description | Understand health insurance, MedPay, provider billing and possible repayment issues while a Nevada car accident claim is pending. |
-| Recommended URL slug | `/resources/medical-bills-after-nevada-car-accident` |
-| Primary keyword | who pays medical bills after car accident Nevada |
-| Secondary keywords | MedPay Nevada; health insurance after car accident; medical bills before settlement Las Vegas; uninsured driver medical bills |
-| Search intent | Informational: paying for treatment before a claim resolves |
+| Meta description | Got a medical bill while your Nevada car accident claim is pending? Learn what to ask your provider, how MedPay works and what Nevada requires before collection. |
+| Recommended URL | `/resources/medical-bills-after-nevada-car-accident` |
+| Search intent | Handle treatment bills while an injury claim is pending |
 | Supporting practice page | `/practice/car-accidents` |
-| Draft/source-check date | November 13, 2026; this is not a publication or attorney-review date |
+| Editorial revision and source check | November 30, 2026 |
 
 <!-- BEGIN PROPOSED ARTICLE -->
 
 # Who Pays Medical Bills After a Nevada Car Accident?
 
-The driver who caused a crash may be responsible for your injury losses, but that does not mean the driver’s insurer will pay each medical bill as it arrives. While the claim is being evaluated, payment may involve your health insurance, purchased medical payments coverage, a provider arrangement or your own funds. Which options apply depends on the available benefits and the facts of the claim.
+While a Nevada car accident claim is pending, treatment bills may be paid through health insurance, medical payments coverage on an auto policy, or a payment arrangement with the provider. You may owe part of the bill yourself. The driver who caused your injuries may be liable for damages under Nevada law, and the driver’s liability insurer may still be investigating when the bills arrive. [NRS 41.130](https://www.leg.state.nv.us/NRS/NRS-041.html#NRS041Sec130) · [Nevada Division of Insurance auto coverage guide](https://doi.nv.gov/Consumers/Automobile_Insurance/Automobile_Insurance/)
 
-If the hospital sends a bill while the auto insurer is still investigating, call the provider’s billing office and ask which insurer has received the bill, whether it is pending or denied, and what amount the provider says you owe now. Ask for an itemized statement and compare it with any explanation of benefits from your insurer.
+## Start with the bill in front of you
 
-## Separate treatment bills from the injury claim
+Call the number on the statement. Ask which visit the bill covers, who received the insurance claim and what the billing office says you owe today. If the office submitted a claim, ask for the claim number and date it was sent. If the insurer denied it, ask for the written reason and who can supply any missing information.
 
-There are two questions to address: how a particular bill will be handled now, and what crash-related losses you may later recover. An insurer reviewing liability may still be investigating the collision, the treatment and the available coverage when a provider sends a bill.
+Ask for an itemized statement. If your health plan processed the claim, match the provider and service date on the bill to the plan’s explanation of benefits (EOB). The EOB shows how the plan processed the charges and what it assigned to you. If the amounts differ, ask the billing office to confirm whether it recorded the insurance payment, adjustments and any payments you made. [CMS guide to reading an EOB](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/read-explanation-benefits)
 
-You should not assume that giving a clinic an auto-insurance claim number means payment has been accepted. Ask whether the provider submitted a claim, to whom, and what response it received. Keep the bill and any explanation of benefits or denial together so you can see what remains unresolved.
+One emergency visit can generate separate accounts. University Medical Center of Southern Nevada (UMC) tells patients that doctors may bill separately from the hospital. If your plan shows it processed the hospital claim, use the doctor’s billing number to check the doctor’s statement. Keep one entry per account with the service date, provider balance, insurer response and next follow-up. If you continued treatment after returning home from Las Vegas, keep those accounts in the same list. [UMC billing and insurance](https://www.umcsn.com/patients-visitors/patient-information/billing-insurance)
 
-This approach is useful after a crash anywhere in the valley, including Las Vegas, Henderson and North Las Vegas. If you received care in Clark County and continued treatment after returning home, keep records from both places in the same file.
+## Check which insurance may pay
 
-## What payment sources should you check?
+### Health insurance and Nevada hospital bills
 
-The following are possibilities to investigate, not a promise that every source is available or that they pay in a fixed order.
+Ask your provider and health plan how to submit the accident-related charges and whether either needs details about other coverage. Check the plan’s response for what it covered and any deductible, copay or coinsurance it says you owe.
 
-| Possible source | Documents to look for | Question to ask |
-| --- | --- | --- |
-| Health insurance | Plan information, provider bill and explanation of benefits | Was the claim submitted, and what benefits, deductibles or network rules apply? |
-| Medical payments coverage, or MedPay | Auto-policy declarations, coverage form and claim correspondence | Did I purchase this benefit, who is insured and how much remains available? |
-| Uninsured/underinsured motorist coverage | Auto policy, endorsements and any rejection documents | Could this coverage apply to my injuries if the responsible driver lacks sufficient coverage? |
-| Provider payment arrangement | Written billing, payment-plan or other agreement | What must I pay, when is it due and what happens if the injury claim does not produce a recovery? |
-| Liability recovery | Claim correspondence and any proposed agreement | Has responsibility and coverage been established, and which losses does a proposed payment address? |
+Nevada limits what a hospital can collect while certain claims are pending. If the person responsible for the bill has health insurance or may qualify for a public program that could pay the hospital bill in whole or in part, the hospital generally must submit the bill and wait for the insurer or program to make a payment determination before pursuing collection. The statute makes an exception for copayments and deductibles. If the hospital is asking you to pay the full bill, ask whether it submitted the claim and what decision it received. [NRS 449A.159(1)](https://www.leg.state.nv.us/NRS/NRS-449A.html#NRS449ASec159)
 
-### Health insurance
+### Medical payments coverage (MedPay)
 
-If you have a health plan, ask the provider and plan how to submit the accident-related treatment. Check whether a denial concerns missing information, coverage, a provider-network issue or another reason. An explanation of benefits can help you compare what was billed, what the plan allowed and what it says you may owe.
+Nevada requires auto insurers doing business in the state to offer people insured under a passenger-car or motorcycle policy the option to buy at least $1,000 in coverage for reasonable and necessary crash-related medical expenses. If your policy includes MedPay, it can pay qualifying expenses regardless of fault. Check the policy in effect on the crash date. Ask your insurer who is covered, how much coverage remains and what documents it needs to process a bill. [NRS 687B.145(3)](https://www.leg.state.nv.us/NRS/NRS-687B.html#NRS687BSec145) · [Nevada Division of Insurance auto coverage guide](https://doi.nv.gov/Consumers/Automobile_Insurance/Automobile_Insurance/)
 
-Do not assume a bill is correct simply because it arrived, or that you can disregard it because someone else caused the crash. Ask for an itemized statement and an explanation of disputed charges. Keep notes of calls and copies of any appeal or information request.
+### Uninsured or underinsured motorist coverage (UM/UIM)
 
-### Nevada MedPay coverage
+If the other driver has no insurance or carries too little, check your policy for UM/UIM coverage. Nevada generally requires insurers to offer UM/UIM on passenger-car and motorcycle policies. Its separate uninsured-vehicle coverage statute allows a named insured to reject that coverage in writing on the insurer’s form. A UM/UIM claim depends on your coverage and what you are legally entitled to recover. Keep following up on your bills while the claim is being evaluated. [NRS 687B.145(2), (5)](https://www.leg.state.nv.us/NRS/NRS-687B.html#NRS687BSec145) · [NRS 690B.020](https://www.leg.state.nv.us/NRS/NRS-690B.html#NRS690BSec020) · [Max Law’s UM/UIM guide](https://www.maxlawnv.com/practice/underinsured-and-uninsured-accidents)
 
-[NRS 687B.145(3)](https://www.leg.state.nv.us/NRS/NRS-687B.html#NRS687BSec145) requires insurers transacting motor-vehicle insurance in Nevada to offer an insured with a passenger-car or motorcycle policy the option to buy at least $1,000 of medical-expense coverage. A required offer does not mean you purchased the benefit.
+## If you’re uninsured or can’t afford the balance
 
-The Nevada Division of Insurance explains that MedPay can cover qualifying medical expenses without regard to fault. If you bought it, review the actual limits, insured-person definitions and claim requirements rather than assuming every treatment bill will be paid. [Nevada DOI consumer guide, medical-payments discussion](https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Consumers/Automobile_Insurance/2024_Auto_Guide_FINAL.pdf).
+Ask the billing office about financial assistance and payment plans. UMC lists discounts for uninsured Clark County residents who qualify. If a doctor billed you separately, ask that office which assistance or payment terms it offers for its account. [UMC billing and insurance](https://www.umcsn.com/patients-visitors/patient-information/billing-insurance)
 
-### What if the driver who caused the crash is uninsured?
+If a provider offers to wait for payment from a future settlement, ask for the terms in writing. Find out what you would owe if the claim ends without a recovery or the recovery falls short of the balance.
 
-Review your own auto coverage as well as any information about the other driver. Nevada’s [UM/UIM offer rules](https://www.leg.state.nv.us/NRS/NRS-687B.html#NRS687BSec145) and [uninsured-vehicle coverage provisions](https://www.leg.state.nv.us/NRS/NRS-690B.html#NRS690BSec020) do not mean every injured person has purchased coverage for every situation.
+## If you receive a collection notice
 
-UM/UIM is also not simply a replacement health plan that automatically pays bills on receipt. Coverage, legal responsibility, injury losses and policy conditions may need to be evaluated. Max Law’s [uninsured and underinsured accident page](https://www.maxlawnv.com/practice/underinsured-and-uninsured-accidents) explains the broader coverage-review issue.
+For medical debt incurred on or after January 1, 2026, Nevada requires health care entities covered by NRS 439B.2841 to give patients an itemized statement with billing codes and contact information for someone who can discuss and adjust the balance before taking or authorizing collection action. Small practitioner group practices as defined by Nevada law are exempt from this section. [NRS 439B.2841(1), (7)](https://www.leg.state.nv.us/NRS/NRS-439B.html#NRS439BSec2841) · [2025 Assembly Bill 343, §§ 26 and 28](https://archive.leg.state.nv.us/Session/83rd2025/Bills/AB/AB343_EN.pdf)
 
-## What if you do not have health insurance?
+Keep a copy of the notice and check any response deadline. Ask for the itemized balance and the status of any insurance claim. If you have an injury attorney, send them the notice and any EOB or proof of payment so they can see which amount is in dispute.
 
-Ask about purchased MedPay and any other potentially applicable benefits. You can also ask the provider about financial assistance, payment options or a written billing arrangement. Get the terms before assuming payment can wait until the case ends.
+## If someone asks for repayment after a settlement
 
-If a provider proposes payment from a future recovery, ask what happens if the claim is unsuccessful or the recovery does not cover the balance. A treatment arrangement does not guarantee compensation, erase a debt or establish that every charge is recoverable from another party.
+Medicare can make a conditional payment for covered treatment when a responsible primary payer does not pay promptly. Medicare can recover those payments after a settlement, judgment, award or other qualifying payment. If you have Medicare and a pending liability case, CMS directs you to report it to the Benefits Coordination & Recovery Center. [CMS Medicare recovery guidance](https://www.cms.gov/medicare/coordination-benefits-recovery/beneficiary-services/recovery-process) · [CMS conditional-payment guidance](https://www.cms.gov/medicare/coordination-benefits-recovery/attorney-services/conditional-payment-information)
 
-If you are injured, seek appropriate medical care and raise payment concerns with the provider. An attorney can discuss claim and coverage questions; that conversation is not a substitute for medical evaluation or a promise to fund treatment.
+Keep any reimbursement request or hospital lien notice with your billing records. Ask which payments or charges it covers and give a copy to your attorney before you sign a settlement. [Max Law’s insurance settlement guide](https://www.maxlawnv.com/practice/insurance-settlements-and-checks)
 
-## Can someone seek repayment after paying a bill?
+## Talk with Max Law about your medical bills
 
-Payment and final responsibility are not always the same. Some benefits or arrangements may involve a later reimbursement claim. A medical bill, a claimed lien and an insurer’s repayment request should be examined separately.
+Bring the bills, insurance responses and payment records you have. The Law Offices of Saggese & Associates can discuss how those records and available insurance may affect your Nevada car accident claim. [Max Law’s car accident practice](https://www.maxlawnv.com/practice/car-accidents)
 
-Medicare is one example with its own federal process. Under Medicare Secondary Payer rules, Medicare may make a conditional payment when a responsible primary plan does not pay promptly. It may seek repayment when there is a settlement or other qualifying payment. That process should not be treated as the rule for every private health plan. [CMS conditional-payment guidance, 42 U.S.C. § 1395y(b)](https://www.cms.gov/medicare/coordination-benefits-recovery/attorney-services/conditional-payment-information).
+[Request a free consultation](https://www.maxlawnv.com/contact) or call [(702) 778-8883](tel:+17027788883).
 
-Tell your attorney about benefits that paid for care and any repayment correspondence. For questions about deductions and money distributed after a case resolves, see Max Law’s existing [insurance settlements and checks guide](https://www.maxlawnv.com/practice/insurance-settlements-and-checks).
-
-## A simple way to track bills while your claim is pending
-
-Create a list with one row for each provider or account. Record the treatment date, amount billed, insurer contacted, response, payments and the balance being questioned. Keep related documents together rather than forwarding a bill without its explanation of benefits.
-
-If you receive separate statements from an emergency department, radiology provider or ambulance service, log each under its own account number. A payment or denial for one statement may leave the others outstanding. Ask each billing office what it has on file before assuming every charge went through the same insurer.
-
-Useful questions include:
-
-- Has this bill been submitted to the intended insurer?
-- Is more information needed, and who needs to provide it?
-- Is the charge disputed, denied or still being processed?
-- Is a payment arrangement in writing, and what are its conditions?
-- Has anyone asserted a right to repayment from a recovery?
-
-If a collection notice arrives, address it promptly with the provider and your attorney rather than assuming the accident claim stops the process. Do not send sensitive medical records through an unsecured public contact form; ask how to provide them securely.
-
-## Talk with Max Law about treatment-related claim questions
-
-Bring the bills and coverage documents you have, even if your file is incomplete. The Law Offices of Saggese & Associates can discuss how medical documentation and available insurance may fit into your [Nevada car accident claim](https://www.maxlawnv.com/practice/car-accidents).
-
-[Request a free consultation](https://www.maxlawnv.com/contact) or call [(702) 778-8883](tel:+17027788883). Available coverage and recovery depend on your circumstances; no payment source or outcome is guaranteed.
-
-*General information only. Your policy, benefit plan, billing agreements and applicable law determine the available options.*
+*General information only. Your options depend on your coverage, billing agreements and circumstances.*
 
 <!-- END PROPOSED ARTICLE -->
 
-## Sources and verification — not for publication
+## Source verification for editors
 
-Source checks performed November 13, 2026. No insurance policy or individual benefit plan was reviewed.
+Official sources were checked November 30, 2026. Coverage descriptions are general because each reader’s policy, benefit plan and billing agreements can differ.
 
-| Source | Supported point | Access/currency qualification |
-| --- | --- | --- |
-| [NRS 687B.145(2)–(3)](https://www.leg.state.nv.us/NRS/NRS-687B.html#NRS687BSec145) | MedPay/UM/UIM offers | Current Legislature text revisited; offer and purchase distinguished |
-| [NRS 690B.020](https://www.leg.state.nv.us/NRS/NRS-690B.html#NRS690BSec020) | UM framework and written rejection | Current Legislature text revisited; no promise of coverage or stacking |
-| [Nevada DOI 2024 guide](https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Consumers/Automobile_Insurance/2024_Auto_Guide_FINAL.pdf) | General MedPay/coverage explanation | Official historical consumer guide; not labeled a 2026 edition. Operative offer rule separately checked in current statute |
-| [CMS conditional-payment guidance](https://www.cms.gov/medicare/coordination-benefits-recovery/attorney-services/conditional-payment-information) | Medicare-specific process and federal statute reference | Official page revisited; does not establish private-plan, Medicaid or provider-lien rules |
+| Source | What it supports |
+| --- | --- |
+| [NRS 41.130](https://www.leg.state.nv.us/NRS/NRS-041.html#NRS041Sec130) and [Nevada DOI auto coverage guide](https://doi.nv.gov/Consumers/Automobile_Insurance/Automobile_Insurance/) | Liability for injury through another person’s wrongful act, neglect or default, and general descriptions of bodily injury liability, MedPay and UM/UIM insurance. |
+| [NRS 449A.153–.159](https://www.leg.state.nv.us/NRS/NRS-449A.html#NRS449ASec153) | Hospital care and responsible-party definitions, the wait for an insurer or eligible program’s determination, and the copayment and deductible exception. |
+| [NRS 687B.145(2)–(3), (5)](https://www.leg.state.nv.us/NRS/NRS-687B.html#NRS687BSec145) and [NRS 690B.020](https://www.leg.state.nv.us/NRS/NRS-690B.html#NRS690BSec020) | MedPay purchase option and amount, UM/UIM offer and qualifying policies, and written rejection of uninsured-vehicle coverage on the insurer’s form. |
+| [NRS 439B.2841](https://www.leg.state.nv.us/NRS/NRS-439B.html#NRS439BSec2841), [NRS 439B.2809–.2819](https://www.leg.state.nv.us/NRS/NRS-439B.html#NRS439BSec2809) and [enacted AB 343, §§ 22, 26 and 28](https://www.leg.state.nv.us/Session/83rd2025/Bills/AB/AB343_EN.pdf) | Required disclosures before collection by covered entities, exemption for small practitioner group practices, and applicability to medical debt incurred on or after January 1, 2026. |
+| [Clark County’s government services overview](https://www.clarkcountynv.gov/residents/about_clark_county/) and [UMC billing and insurance](https://www.umcsn.com/patients-visitors/patient-information/billing-insurance) | Clark County’s public hospital, separate doctor billing, and UMC discounts for qualifying uninsured Clark County residents. These billing examples describe UMC’s practices. |
+| [CMS guide to reading an EOB](https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/read-explanation-benefits) | Matching insurer documents to bills by provider, service date and patient balance. |
+| [42 U.S.C. § 1395y(b)(2)](https://uscode.house.gov/us/usc/t42/s1395y/) and [CMS Medicare recovery process](https://www.cms.gov/medicare/coordination-benefits-recovery/beneficiary-services/recovery-process) | Medicare reporting, conditional payments and recovery under federal Medicare Secondary Payer rules. |
 
-**Existing-content comparison:** Read current car, UM/UIM and settlement pages; live URLs returned 200. This article concentrates on identifying payment sources, billing questions and records during treatment. It sends release/disbursement details to the existing settlement owner. The Media-linked [older insurance column](https://www.reviewjournal.com/life/ask-a-lawyer-everything-you-need-to-know-about-car-insurance/) again blocked full access; its scope remains a review item, not a claimed omission.
+The draft focuses on working through individual bills during treatment. Existing Max Law pages cover representation, UM/UIM disputes and settlement disbursement. Full text of the older Review-Journal insurance column linked from Media remains unverified for overlap.
 
-**Competitor gap check:** Revisited [Ruiz’s medical-bills article](https://www.ruizlawnv.com/who-pays-medical-bills-after-car-accident-nevada/). This original draft adds a document/question table and practical billing reconciliation, while avoiding promises of lien treatment or reduced balances. No competitor legal claim is used as authority.
+**Search quality** — Google Search Central recommends accuracy, quality and relevance for AI-assisted content. Its spam policy addresses generating many pages primarily to manipulate rankings, including AI-generated pages that add little value. The UMC billing example, account-by-account workflow and current Nevada collection rule give this guide a specific reader task. [Google’s generative AI guidance](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) · [Google’s scaled content abuse policy](https://developers.google.com/search/docs/essentials/spam-policies#scaled-content)
 
-## Legal-review notes — not for publication
+## Legal and editorial review notes
 
-**All items remain open. Corrina should coordinate attorney review with Marc where legal judgment is required.**
+- Confirm the scope of NRS 449A.159 and NRS 439B.2841, including the difference between a pending hospital insurance claim and collection of a medical debt.
+- Confirm the MedPay and UM/UIM descriptions and the Medicare reporting and recovery language. Specific provider-lien validity and private plan reimbursement issues require individual review.
+- Check the older Review-Journal column through an authorized copy for overlap and confirm the firm’s description of consultation services.
+- Record actual editorial and attorney review separately. Assign a public byline or reviewer credit only after the named person participates and authorizes the attribution.
 
-- Confirm the MedPay and UM/UIM wording, including which insureds/offers the statute covers. Approve the deliberately limited description of benefits rather than implying automatic payment.
-- Review statements about current bills, payment arrangements, collections and possible reimbursement. No provider-lien validity rule, ERISA rule, Medicaid rule or workers’ compensation priority is asserted; add such detail only with separately verified authority and legal approval.
-- Confirm that the Medicare paragraph properly distinguishes conditional payment and recovery without implying the same rules govern all benefit plans.
-- Review the Media-linked insurance column through an authorized copy for overlap. The user has authorized this complete draft; inaccessible source text has not been presumed absent or copied.
-- Confirm the firm’s accurate description of medical-documentation assistance and secure document intake. The draft does not promise treatment funding, a particular provider arrangement or a reduction in bills.
-- Assign a public author/reviewer only after the responsible person actually participates and authorizes attribution. Corrina’s administrative review is not an attorney-approval claim.
-
-**Decision:** ☐ Approve draft for next-phase planning ☐ Revise ☐ Hold. **Review date / notes:** ____________________
+**Decision** — ☐ Approve draft for next-phase planning ☐ Revise ☐ Hold

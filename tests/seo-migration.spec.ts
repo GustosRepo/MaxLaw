@@ -107,6 +107,23 @@ test('both practice overviews are linked from the homepage and service areas', a
   expect(await practice.text()).toMatch(/id="injury-law"/);
 });
 
+test('public text and images receive the appropriate security headers', async ({ request }) => {
+  for (const path of ['/', '/contact', '/resources/medical-bills-after-nevada-car-accident', beckmanPath]) {
+    const response = await request.get(path);
+    expect(response.status(), path).toBe(200);
+    const headers = response.headers();
+    expect(headers['x-frame-options'], path).toBe('SAMEORIGIN');
+    expect(headers['x-content-type-options'], path).toBe('nosniff');
+    expect(headers['referrer-policy'], path).toBe('strict-origin-when-cross-origin');
+    expect(headers['content-security-policy'], path).toBe("base-uri 'self'; frame-ancestors 'self'; object-src 'none'");
+  }
+
+  const image = await request.get('/_next/image?url=%2Foffice-building.jpg&w=384&q=75');
+  expect(image.status()).toBe(200);
+  expect(image.headers()['content-type']).toMatch(/^image\//);
+  expect(image.headers()['content-security-policy']).toContain('sandbox');
+});
+
 test('sitemap contains only direct canonical public pages', async ({ request }) => {
   const response = await request.get('/sitemap.xml');
   expect(response.status()).toBe(200);

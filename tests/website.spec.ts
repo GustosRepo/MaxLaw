@@ -133,6 +133,31 @@ test('press form submits a real inquiry with consent and correct case type', asy
   expect(submitted?.recaptchaToken).toBe('browser-captcha-token-1');
 });
 
+test('consented chat and analytics scripts and the on-demand office map can load', async ({ page }) => {
+  await page.route('https://www.apexchat.net/scripts/invitation.ashx?*', route => route.fulfill({
+    contentType: 'application/javascript',
+    body: "document.documentElement.dataset.testChat = 'loaded';",
+  }));
+  await page.route('https://www.googletagmanager.com/gtag/js?*', route => route.fulfill({
+    contentType: 'application/javascript',
+    body: "document.documentElement.dataset.testAnalytics = 'loaded';",
+  }));
+  await page.route('https://www.google.com/maps?*', route => route.fulfill({
+    contentType: 'text/html',
+    body: '<p>Office map test response</p>',
+  }));
+
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Accept', exact: true }).click();
+  await expect(page.locator('html')).toHaveAttribute('data-test-chat', 'loaded');
+  await expect(page.locator('html')).toHaveAttribute('data-test-analytics', 'loaded');
+
+  await page.goto('/contact');
+  await page.getByRole('button', { name: 'Show office map' }).click();
+  const map = page.frameLocator('iframe[title="Office location map"]');
+  await expect(map.getByText('Office map test response', { exact: true })).toBeVisible();
+});
+
 test('cookie preferences can revoke consent and unload third-party scripts', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'Accept', exact: true }).click();

@@ -2,7 +2,7 @@ import React from 'react'
 import Link from 'next/link'
 import Breadcrumbs from '../../components/Breadcrumbs'
 import { TOTAL_RECOVERED_DISPLAY } from '@/lib/constants'
-import { carAccidentReportGuide, rearEndCollisionGuide } from '@/lib/resources'
+import { carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide } from '@/lib/resources'
 
 export default function CarAccidentsPageClient() {
   const breadcrumbItems = [
@@ -111,6 +111,7 @@ export default function CarAccidentsPageClient() {
             <h2 className="text-xl font-semibold mb-4">Compensation and Supporting Records</h2>
             <p className="text-white/80 mb-4">Depending on liability and the evidence, an injury claim may include reasonable medical expenses, lost earnings, future medical needs or reduced earning capacity, and pain and suffering. Future losses require support; they are not assumed from the fact that a crash occurred. Each case turns on its own injuries, causation, and proof.</p>
             <p className="text-white/80 mb-4">Keep treatment records, bills, pay records, and information about missed work or everyday limitations. Repair estimates can help document a separate vehicle-damage issue. A lawyer can explain which losses fit the claim and whether medical or other expert evidence is needed. These possible categories do not establish a settlement value or guarantee a recovery.</p>
+            <p className="text-white/80">If a bill arrives while your claim is pending, see <Link href={carAccidentMedicalBillsGuide.path} className="text-[#d4af37] underline">who may pay medical bills after a Nevada car accident</Link> and what to ask the billing office.</p>
           </section>
 
           <section className="rounded-2xl p-6 bg-gradient-to-br from-white/3 to-transparent border border-white/8 shadow-lg">

@@ -1,5 +1,13 @@
 export const RESOURCES_PATH = '/resources'
 
+export const carAccidentMedicalBillsGuide = {
+  path: `${RESOURCES_PATH}/medical-bills-after-nevada-car-accident`,
+  title: 'Who Pays Medical Bills After a Nevada Car Accident?',
+  description: 'Got a medical bill while your Nevada car accident claim is pending? Learn what to ask your provider, how MedPay works and what Nevada requires before collection.',
+  date: '2026-11-30',
+  dateLabel: 'Sources checked November 30, 2026',
+}
+
 export const carAccidentReportGuide = {
   path: `${RESOURCES_PATH}/las-vegas-car-accident-report`,
   title: 'How to Get a Las Vegas Car Accident Report',
@@ -16,4 +24,4 @@ export const rearEndCollisionGuide = {
   dateLabel: 'November 23, 2026',
 }
 
-export const resourceGuides = [carAccidentReportGuide, rearEndCollisionGuide]
+export const resourceGuides = [carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

@@ -147,7 +147,7 @@ test('main pages render without overflow, duplicate headings, nested main or bro
   const errors: string[] = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.addInitScript(() => localStorage.setItem('maxlaw-cookie-consent', 'rejected'));
-  for (const route of ['/', '/about', '/media', '/results', '/contact', '/practice/car-accidents', '/criminal-defense/record-sealing']) {
+  for (const route of ['/', '/about', '/media', '/results', '/contact', '/practice/car-accidents', '/criminal-defense/record-sealing', '/resources/medical-bills-after-nevada-car-accident']) {
     await page.goto(route);
     await expect(page.locator('h1')).toHaveCount(1);
     await expect(page.locator('main main')).toHaveCount(0);

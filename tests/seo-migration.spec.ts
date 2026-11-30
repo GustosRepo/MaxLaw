@@ -113,11 +113,12 @@ test('sitemap contains only direct canonical public pages', async ({ request }) 
   const xml = await response.text();
   expect(xml).not.toContain('<lastmod>');
   const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-  expect(urls).toHaveLength(41);
+  expect(urls).toHaveLength(42);
   expect(urls).toContain(`${origin}${beckmanPath}`);
   expect(urls).toContain(`${origin}/criminal-defense`);
   expect(urls).toContain(`${origin}/resources`);
   expect(urls).toContain(`${origin}/resources/las-vegas-car-accident-report`);
+  expect(urls).toContain(`${origin}/resources/medical-bills-after-nevada-car-accident`);
   expect(urls).toContain(`${origin}/resources/rear-end-collision-las-vegas`);
   expect(new Set(urls).size).toBe(urls.length);
   const titles = new Set<string>();
@@ -163,6 +164,30 @@ test('the rear-end guide is discoverable and sourced in initial HTML', async ({ 
   const blogPosting = structuredData.find(node => node['@type'] === 'BlogPosting');
   expect(blogPosting?.url).toBe(`${origin}${path}`);
   expect(html.toLowerCase()).toContain(`datetime="${blogPosting.datePublished}"`);
+});
+
+test('the medical bills guide is discoverable and cites state and local sources in initial HTML', async ({ request }) => {
+  const path = '/resources/medical-bills-after-nevada-car-accident';
+  for (const source of ['/resources', '/practice/car-accidents']) {
+    const response = await request.get(source);
+    expect(response.status()).toBe(200);
+    expect(await response.text()).toContain(`href="${path}"`);
+  }
+
+  const article = await request.get(path);
+  expect(article.status()).toBe(200);
+  const html = await article.text();
+  expect(html).toMatch(/<h1\b[^>]*>Who Pays Medical Bills After a Nevada Car Accident\?<\/h1>/);
+  for (const source of [
+    'https://www.leg.state.nv.us/NRS/NRS-449A.html#NRS449ASec159',
+    'https://www.leg.state.nv.us/NRS/NRS-687B.html#NRS687BSec145',
+    'https://www.leg.state.nv.us/NRS/NRS-439B.html#NRS439BSec2841',
+    'https://www.umcsn.com/patients-visitors/patient-information/billing-insurance',
+  ]) {
+    expect(html).toContain(`href="${source}"`);
+  }
+  expect(html).toContain('href="/practice/car-accidents"');
+  expect(html).toContain('Sources checked November 30, 2026');
 });
 
 test('diagnostics remain noindexed while verification and public pages stay accessible', async ({ request }) => {

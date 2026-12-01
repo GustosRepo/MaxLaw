@@ -1,33 +1,41 @@
-**Review status:** Complete draft for Corrina, Marc Saggese’s assistant. Not reviewed or approved by Corrina or Marc. Nothing has been published.
+**Review status** — Source-checked draft for Corrina. Attorney review and publication are pending.
 
 ## SEO metadata — review only
 
 | Field | Proposed value |
 | --- | --- |
-| SEO title | Las Vegas Truck Accident Evidence: What to Preserve |
-| Meta description | Learn how truck logs, ELD records, vehicle data, maintenance files and video may help a Nevada crash claim, and why early preservation matters. |
+| SEO title | What Evidence to Save After a Las Vegas Truck Accident |
+| Meta description | Learn what to save after a Las Vegas truck crash, where to look for video and carrier records, and how federal retention rules vary by record. |
 | Recommended URL slug | `/resources/truck-accident-evidence-nevada` |
 | Primary keyword | truck accident evidence Las Vegas |
 | Secondary keywords | truck evidence preservation Nevada; ELD crash records; truck ECM evidence; carrier maintenance records |
 | Search intent | Informational: identifying and preserving evidence |
 | Supporting practice page | `/practice/truck-accidents` |
-| Draft/source-check date | November 13, 2026; this is not a publication or attorney-review date |
+| Lead and social image | `/content/las-vegas-truck-accident-evidence.webp` |
+| Source-check date | November 30, 2026 |
 
 <!-- BEGIN PROPOSED ARTICLE -->
 
-# What Evidence Matters After a Las Vegas Truck Accident?
+# What Evidence Should You Save After a Las Vegas Truck Accident?
 
-A truck accident claim may depend on evidence that never appears in the police report: driver logs, electronic records, maintenance files, dispatch messages and the condition of the truck itself. Different people may control those materials, and they may not keep them for the same length of time.
+Save your original photos and video, write down the crash location and keep the police incident number and tow paperwork. If a business camera or the truck’s onboard systems may have captured information, tell your attorney where to look. The trucking company, a camera owner and a repair shop may each hold records that help answer different questions about the crash.
 
-If you were injured, save the records you already have and ask promptly about preserving other evidence. You do not need access to the trucking company’s files before speaking with an attorney.
+![White semi-truck and trailer parked in front of desert mountains](../../public/content/las-vegas-truck-accident-evidence.webp)
 
-## Start with what you can safely document
+*AI-generated illustration.*
 
-Your own records can help establish where the collision happened, who was involved and what changed afterward. Keep original photographs and videos, witness contact details, the incident number, insurance correspondence and treatment records. Save repair estimates and information showing where the damaged vehicle is being stored.
+## What you can save yourself
 
-If you have a photo of the truck, keep the full image. A company name, vehicle number, plate or USDOT number may help identify participants. The tractor, trailer and cargo can have different owners or business connections; one logo does not explain every relationship.
+- **Crash details.** Write down the date, approximate time, direction of travel and nearest exit or cross street. If the crash was on I-15, include the exit or mile marker if you know it. Save the incident number and responding agency’s name.
+- **Vehicle identifiers.** Keep full photos of the tractor and trailer if you already have them. A plate, unit number or U.S. Department of Transportation (USDOT) number may help identify the vehicle or carrier.
+- **Original files and witness details.** Save the original dashcam clip and photos, along with the names and contact details of witnesses. Make a note of nearby businesses whose cameras might have had a view of the crash.
+- **Tow, repair and claim paperwork.** Keep the tow receipt or storage address, repair estimates, insurance messages and treatment records. If a repair or disposal is already scheduled, tell your attorney so they can evaluate whether an inspection is needed.
 
-For a crash on I-15, US-95 or the Beltway, note the direction of travel, nearby interchange and approximate time. For a collision on a Las Vegas, Henderson or North Las Vegas street, preserve the street names and any nearby business or camera locations. Do not return to traffic or enter private property to gather evidence.
+![Dashcam and memory card beside a folder and notebook](../../public/content/truck-accident-evidence-checklist.webp)
+
+*AI-generated illustration of items you can use to save footage and organize crash records.*
+
+If you have a USDOT number, enter it in the Federal Motor Carrier Safety Administration’s free Company Snapshot search. You can also search by company name. Save the result as a lead for identifying the carrier. The company’s role in the crash depends on what the investigation finds. [FMCSA Company Snapshot](https://safer.fmcsa.dot.gov/companysnapshot.aspx).
 
 ## Which records may be held by someone else?
 
@@ -43,62 +51,50 @@ The evidence needed depends on the issues being investigated. A brake-failure al
 | Video | Fleet operator, motorist, business or public agency | Vehicle movements or conditions visible within the recording |
 | Driver qualification information | Carrier and relevant record holders | Training, licensing and qualification questions |
 
-These are possible sources, not a statement that every record exists or proves wrongdoing. An investigation should compare records with the collision evidence and the injuries being claimed.
+Use the table to flag likely record holders. Availability depends on the vehicle, the equipment and the records each holder kept.
 
 ## ELD records, vehicle event data and video are different
 
 ### Electronic logging devices
 
-An electronic logging device, or ELD, is used to record driver duty-status information where the rules require it. Those records may help investigate driving time and rest periods. They are not a continuous video of the trip, and they do not answer every question about what happened at impact.
-
-Federal logging requirements have exceptions. The applicable operation and records must be identified before concluding that a missing ELD record shows a violation. [49 CFR 395.8](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-A/section-395.8).
+An electronic logging device (ELD) records a driver’s duty status where federal rules require its use. Investigators can use those entries to check driving time and periods off duty. Whether a driver had to use an ELD depends on the trip and any applicable exceptions. [49 CFR 395.8(a)](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-A/section-395.8).
 
 ### ECM and event information
 
-An engine control module, or ECM, and any available event-recording functions are separate from the ELD’s duty-status purpose. What can be recovered depends on the vehicle, equipment, event and available data. An expert may need to identify the relevant system and appropriate download method.
-
-There is no sound reason to assume every truck has the same “black box,” records the same information or overwrites it after a universal number of days.
+Depending on the truck and equipment, its engine control module (ECM) may store data from a driving event. In one Kansas crash investigation, the National Transportation Safety Board used ECM data to estimate the truck’s speed at impact and used roadway marks to assess where the driver took evasive action. An expert can help identify what equipment was installed and which data may be recoverable. [NTSB crash investigation](https://www.ntsb.gov/investigations/pages/hwy16fh017.aspx), [NHTSA research on event data recorders](https://www.nhtsa.gov/research-data/event-data-recorder).
 
 ### Cameras in the Las Vegas Valley
 
-Identify a camera’s owner before assuming footage exists. A fleet camera, a motorist’s dashcam and a business security camera are different potential sources.
-
-[Nevada 511’s official FAQ](https://www.nvroads.com/about/faq) says its traffic-monitoring cameras do **not** record and that footage from those cameras is unavailable. Seeing a freeway camera does not mean there is a saved video of your collision. Other camera systems require their own investigation.
+Nevada 511 uses live cameras for traffic monitoring and has no saved footage from those cameras. If you spotted another possible camera, write down the business name or camera location and the time window to check. A nearby business, a passing driver or the truck’s fleet operator may have footage, depending on the system and what it captured. [Nevada 511 FAQ](https://www.nvroads.com/about/faq).
 
 ## How long must trucking records be kept?
 
-Federal rules prescribe retention periods for particular records in covered operations. Nevada also adopts motor-carrier safety regulations with state-specific provisions; applicability must be checked for the vehicle and trip. [NAC 706.2472](https://www.leg.state.nv.us/NAC/NAC-706.html#NAC706Sec2472).
+Federal rules prescribe retention periods for specific records in covered operations. Nevada adopts federal motor-carrier safety rules with state-specific provisions, so which rules apply depends on the vehicle and trip. [NAC 706.2472](https://www.leg.state.nv.us/NAC/NAC-706.html#NAC706Sec2472).
 
 | Record category | Rule to examine | What the rule covers |
 | --- | --- | --- |
 | Duty-status records and required supporting documents | [49 CFR 395.8(k)](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-A/section-395.8) | Carrier retention for at least six months from receipt |
 | ELD backup copy | [49 CFR 395.22(i)](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-B/section-395.22) | Six-month backup on a separate device |
-| Records required by the inspection/maintenance section | [49 CFR 396.3(b)–(c)](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-396/section-396.3) | Specified records generally concern vehicles controlled for 30 consecutive days. Section .3(c) specifies a one-year retention period and retention for six months after the vehicle leaves carrier control |
+| Required inspection, repair and maintenance records | [49 CFR 396.3(b)–(c)](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-396/section-396.3) | Carrier recordkeeping generally covers vehicles it controls for 30 consecutive days. The rule specifies one year of retention and six months of retention after the vehicle leaves the carrier’s control |
 | Accident register and specified accident reports | [49 CFR 390.15(b)](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-390/subpart-B/section-390.15) | Three years after each covered accident |
 
-These rules do not establish a single deadline for every piece of crash evidence. The accident-register requirement, for example, does not mean all camera or electronic vehicle data must remain available for three years. Nor is a regulatory retention minimum permission to destroy information that must be preserved for litigation.
+The periods in the table apply to the listed records. Ask about video and vehicle event data promptly because availability depends on the system and its operator. A duty to preserve evidence for anticipated or ongoing litigation can apply separately from routine record retention. [Nevada Rule of Civil Procedure 37(e)](https://www.leg.state.nv.us/CourtRules/NRCP.html).
 
 ## Preserving evidence and obtaining it are separate steps
 
-An attorney may identify record holders, request preservation and evaluate whether an inspection or formal legal process is appropriate. A preservation request can identify relevant material and explain why it matters. It is not a court order, and it does not automatically give the requester possession of the records.
-
-In a Nevada state-court case, [Rules 34 and 45 of the Nevada Rules of Civil Procedure](https://www.leg.state.nv.us/CourtRules/NRCP.html) provide procedures for document production, inspections and subpoenas, subject to their requirements and protections. Other courts may apply different procedural rules.
-
-Keep evidence you control, too. Preserve original messages, files and recordings rather than relying only on edited clips. If a vehicle may be repaired, sold or disposed of, raise that with counsel promptly so inspection and preservation options can be considered. Do not access another person’s accounts, equipment or property without lawful authority.
+A preservation request asks the holder to keep specific evidence available. If an attorney needs to obtain records in a Nevada state-court case, Rule 34 governs requests to parties for documents, data or inspections, and Rule 45 governs subpoenas. These procedures have their own requirements and protections. [Nevada Rules of Civil Procedure 34 and 45](https://www.leg.state.nv.us/CourtRules/NRCP.html).
 
 ## What if evidence has already been lost?
 
-Loss of evidence does not automatically decide a case. For electronically stored information, [Nevada Rule 37(e)](https://www.leg.state.nv.us/CourtRules/NRCP.html) addresses information that should have been preserved for anticipated or ongoing litigation but was lost because a party failed to take reasonable preservation steps, and cannot be restored or replaced. Remedies depend on the rule’s findings; the most serious specified sanctions require intent to deprive another party of its use.
+For electronic information, Nevada Rule 37(e) applies when a party should have preserved the information for anticipated or ongoing litigation, failed to take reasonable steps to preserve it, and the information cannot be restored or replaced through additional discovery. If the court finds that the loss harmed another party, it may order measures to address that harm. The rule’s most serious remedies require a finding that the party intended to deprive another party of the information’s use. [Nevada Rule of Civil Procedure 37(e)](https://www.leg.state.nv.us/CourtRules/NRCP.html).
 
-Other copies, witness accounts or related records may still help. Tell your attorney what you believe is missing and why, without assuming the loss proves the crash claim or guarantees a sanction.
+Tell your attorney what you believe is missing and why. Another copy, a witness account or a related record may help answer the same question.
 
 ## Bring the evidence you have to a consultation
 
-Useful starting materials include the crash date and location, incident number, vehicle photographs, known company names, witness details, insurance letters and treatment information. Make a separate note of possible cameras or record holders, even if you do not have their records.
+Bring the records you have and a short list of possible cameras or record holders. The Law Offices of Saggese & Associates can discuss what evidence may matter in your case. [Las Vegas truck accident practice](https://www.maxlawnv.com/practice/truck-accidents).
 
-The Law Offices of Saggese & Associates can discuss investigation questions involving a [Las Vegas truck accident claim](https://www.maxlawnv.com/practice/truck-accidents). If the collision involved a delivery van, bus or company car, the firm’s [commercial vehicle accident page](https://www.maxlawnv.com/practice/commercial-vehicle-accidents) explains that related practice area.
-
-[Request a free consultation](https://www.maxlawnv.com/contact) or call [(702) 778-8883](tel:+17027788883). Seeking a consultation does not mean evidence has already been secured; ask what preservation steps may be appropriate for your circumstances.
+[Request a free consultation](https://www.maxlawnv.com/contact) or call [(702) 778-8883](tel:+17027778883).
 
 *General information only. Available evidence, applicable regulations and legal procedures depend on the particular collision.*
 
@@ -106,21 +102,21 @@ The Law Offices of Saggese & Associates can discuss investigation questions invo
 
 ## Sources and verification — not for publication
 
-Source checks performed November 13, 2026. The eCFR pages displayed title-49 currency through November 12, 2026; eCFR is a government-maintained, authoritative but unofficial compilation. Crash-date rules still require legal review.
+Source checks performed November 30, 2026. The eCFR displayed Title 49 as current through November 27, 2026, with its latest amendment dated November 12, 2026. Confirm the version applicable to the crash date during legal review. [eCFR Title 49](https://www.ecfr.gov/current/title-49).
 
 | Source | What was checked |
 | --- | --- |
-| [NRS 706.171](https://www.leg.state.nv.us/NRS/NRS-706.html#NRS706Sec171) and [NAC 706.2472](https://www.leg.state.nv.us/NAC/NAC-706.html#NAC706Sec2472) | Nevada motor-carrier regulatory framework and state adoption/exceptions; not an independent private discovery entitlement |
+| [NRS 706.171](https://www.leg.state.nv.us/NRS/NRS-706.html#NRS706Sec171) and [NAC 706.2472](https://www.leg.state.nv.us/NAC/NAC-706.html#NAC706Sec2472) | Nevada motor-carrier regulatory authority and state adoption and exceptions |
 | [49 CFR 395.8(a), (k)](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-A/section-395.8) | Logging, exceptions and retention |
 | [49 CFR 395.22(i)](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-B/section-395.22) | Separate ELD backup retention |
 | [49 CFR 396.3](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-396/section-396.3) | Required inspection/maintenance records, 30-day-control scope and retention |
-| [49 CFR 390.15](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-390/subpart-B/section-390.15) | Accident register and specified reports; not all crash evidence |
+| [49 CFR 390.15](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-390/subpart-B/section-390.15) | Three-year accident register and the scope of required accident report copies |
 | [NRCP 34, 37(e), 45](https://www.leg.state.nv.us/CourtRules/NRCP.html) | Nevada state-court discovery and lost-ESI framework |
-| [Nevada 511 FAQ](https://www.nvroads.com/about/faq) | Official statement that its traffic-monitoring cameras do not record |
+| [Nevada 511 FAQ](https://www.nvroads.com/about/faq) | Nevada 511 confirms that its traffic-monitoring system provides live views only |
+| [FMCSA Company Snapshot](https://safer.fmcsa.dot.gov/companysnapshot.aspx) | Free carrier lookup by name or USDOT number |
+| [NTSB Goodland investigation](https://www.ntsb.gov/investigations/pages/hwy16fh017.aspx) and [NHTSA event data recorder research](https://www.nhtsa.gov/research-data/event-data-recorder) | Real example of combining ECM and roadway evidence, plus background on recording capabilities |
 
-**Existing-content comparison:** Revisited the live truck and commercial-vehicle pages and their source files. The existing truck page introduces evidence types; this resource explains custody, category-specific retention and preservation without repeating the commercial service pitch. It does not claim all evidence can be obtained before suit.
-
-**Competitor gap check:** Revisited [Ace’s truck-evidence article](https://www.acelawgroup.com/blog/2025/07/truck-accident-case-evidence/). This original draft avoids universal overwrite deadlines and distinguishes maintenance, ELD and accident-register records. Competitor statements were not treated as verified regulation or device specifications.
+**Existing content** — The truck practice page introduces evidence types. The article expands on who may hold those records, what a reader can save and which retention requirements apply to each category.
 
 ## Legal-review notes — not for publication
 

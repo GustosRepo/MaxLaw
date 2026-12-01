@@ -8,13 +8,13 @@ import Breadcrumbs from '../../components/Breadcrumbs'
 
 const { path, title, description, date, dateLabel } = carAccidentReportGuide
 const canonical = `${SITE_URL}${path}`
-const photo = {
-  src: '/content/car_accident.png',
-  width: 640,
-  height: 427,
-  alt: 'A person looking at two damaged cars after a collision',
+const diagram = {
+  src: '/content/las-vegas-crash-report-or-sr1.webp',
+  width: 1200,
+  height: 680,
+  alt: 'Request a copy of a police report from the investigating agency. File Form SR-1 with the Nevada DMV if required.',
 }
-const photoUrl = `${SITE_URL}${photo.src}`
+const diagramUrl = `${SITE_URL}${diagram.src}`
 const linkClass = 'text-[#f1d47f] underline underline-offset-4 hover:text-white'
 
 export const metadata: Metadata = {
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
     description,
     url: canonical,
     siteName: FIRM_NAME,
-    images: [{ url: photoUrl, width: photo.width, height: photo.height, alt: photo.alt }],
+    images: [{ url: diagramUrl, width: diagram.width, height: diagram.height, alt: diagram.alt }],
   },
-  twitter: { card: 'summary_large_image', title, description, images: [photoUrl] },
+  twitter: { card: 'summary_large_image', title, description, images: [diagramUrl] },
 }
 
 const articleData = {
@@ -41,7 +41,7 @@ const articleData = {
   url: canonical,
   headline: title,
   description,
-  image: photoUrl,
+  image: diagramUrl,
   publisher: { '@type': 'Organization', '@id': BUSINESS_ID, name: FIRM_NAME, url: SITE_URL },
 }
 
@@ -91,6 +91,18 @@ export default function LasVegasCarAccidentReportPage() {
             To get a copy of a Las Vegas car accident report, request it from the police agency that investigated the crash. Look for the agency name and event or crash number on the officer’s card, citation, or information exchange sheet. If your paperwork says LVMPD, use Metro’s records page. If it says NHP, use the Nevada Highway Patrol request page.
           </p>
 
+          <figure>
+            <Image
+              src={diagram.src}
+              width={diagram.width}
+              height={diagram.height}
+              alt={diagram.alt}
+              sizes="(min-width: 832px) 768px, (min-width: 768px) calc(100vw - 64px), calc(100vw - 40px)"
+              className="h-auto w-full rounded-xl"
+            />
+            <figcaption className="mt-2 text-sm text-white/70">Check when the <a href="#sr1-filing" className={linkClass}>separate DMV filing requirement</a> applies.</figcaption>
+          </figure>
+
           <section>
             <h2>Where to request a crash report in the Las Vegas Valley</h2>
             <p>
@@ -117,7 +129,7 @@ export default function LasVegasCarAccidentReportPage() {
           </section>
 
           <section>
-            <h2>When does Nevada require DMV Form SR-1?</h2>
+            <h2 id="sr1-filing" className="scroll-mt-24">When does Nevada require DMV Form SR-1?</h2>
             <p>
               A police report request gets you a copy of an existing record. Nevada DMV Form SR-1 is a separate report the driver generally must file within <strong className="text-white">10 days after the crash</strong> if it occurred on a highway or on property the public can access and caused an injury, a death, or apparent damage of <strong className="text-white">$750 or more</strong> to any vehicle or item of property.{' '}
               <a href="https://www.leg.state.nv.us/nrs/NRS-484E.html#NRS484ESec070" className={linkClass}>NRS 484E.070</a>
@@ -142,18 +154,6 @@ export default function LasVegasCarAccidentReportPage() {
             <p>Compare the names, plates, insurance details, and crash location with your records. If you spot an error, keep the original and ask the investigating agency how to submit a correction or supplemental information. Save any evidence that supports the correction.</p>
             <p>A report can identify witnesses and record what the officer observed. If the order of impacts is in dispute, save dashcam footage and photos alongside the report. Our <Link href={rearEndCollisionGuide.path} className={linkClass}>Las Vegas rear-end collision guide</Link> explains what to document.</p>
           </section>
-
-          <figure>
-            <Image
-              src={photo.src}
-              width={photo.width}
-              height={photo.height}
-              alt={photo.alt}
-              sizes="(max-width: 680px) calc(100vw - 40px), 640px"
-              className="h-auto w-full max-w-[640px] rounded-xl"
-            />
-            <figcaption className="mt-2 text-sm text-white/60">Illustrative photo</figcaption>
-          </figure>
 
           <section className="border-t border-white/10 pt-6">
             <h2>Questions about a Las Vegas car accident claim?</h2>

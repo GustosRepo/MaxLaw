@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import { FIRM_NAME, FIRM_PHONE_DISPLAY, FIRM_PHONE_E164, SITE_URL } from '@/lib/constants'
 import { RESOURCES_PATH, carAccidentMedicalBillsGuide } from '@/lib/resources'
@@ -7,6 +8,13 @@ import Breadcrumbs from '../../components/Breadcrumbs'
 
 const { path, title, description, date, dateLabel } = carAccidentMedicalBillsGuide
 const canonical = `${SITE_URL}${path}`
+const diagram = {
+  src: '/content/medical-bill-and-explanation-of-benefits.webp',
+  width: 1200,
+  height: 680,
+  alt: 'Compare a provider bill and explanation of benefits for the same provider and visit date. Call the billing office if the balances differ.',
+}
+const diagramUrl = `${SITE_URL}${diagram.src}`
 const linkClass = 'text-[#f1d47f] underline underline-offset-4 hover:text-white'
 const autoCoverageGuide = 'https://doi.nv.gov/Consumers/Automobile_Insurance/Automobile_Insurance/'
 const umcBillingGuide = 'https://www.umcsn.com/patients-visitors/patient-information/billing-insurance'
@@ -17,8 +25,15 @@ export const metadata: Metadata = {
   description,
   authors: [],
   alternates: { canonical },
-  openGraph: { type: 'article', title, description, url: canonical, siteName: FIRM_NAME },
-  twitter: { card: 'summary', title, description },
+  openGraph: {
+    type: 'article',
+    title,
+    description,
+    url: canonical,
+    siteName: FIRM_NAME,
+    images: [{ url: diagramUrl, width: diagram.width, height: diagram.height, alt: diagram.alt }],
+  },
+  twitter: { card: 'summary_large_image', title, description, images: [diagramUrl] },
 }
 
 const articleData = {
@@ -29,6 +44,7 @@ const articleData = {
   url: canonical,
   headline: title,
   description,
+  image: diagramUrl,
   publisher: { '@type': 'Organization', '@id': BUSINESS_ID, name: FIRM_NAME, url: SITE_URL },
 }
 
@@ -64,6 +80,16 @@ export default function CarAccidentMedicalBillsPage() {
               Ask for an itemized statement. If your health plan processed the claim, match the provider and service date on the bill to the plan’s explanation of benefits (EOB). The EOB shows how the plan processed the charges and what it assigned to you. If the amounts differ, ask the billing office to confirm whether it recorded the insurance payment, adjustments and any payments you made.{' '}
               <a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/guides-resources/read-explanation-benefits" className={linkClass}>CMS guide to reading an EOB</a>
             </p>
+            <figure>
+              <Image
+                src={diagram.src}
+                width={diagram.width}
+                height={diagram.height}
+                alt={diagram.alt}
+                sizes="(min-width: 832px) 768px, (min-width: 768px) calc(100vw - 64px), calc(100vw - 40px)"
+                className="h-auto w-full rounded-xl"
+              />
+            </figure>
             <p>
               One emergency visit can generate separate accounts. University Medical Center of Southern Nevada (UMC) tells patients that doctors may bill separately from the hospital. If your plan shows it processed the hospital claim, use the doctor’s billing number to check the doctor’s statement. Keep one entry per account with the service date, provider balance, insurer response and next follow-up. If you continued treatment after returning home from Las Vegas, keep those accounts in the same list.{' '}
               <a href={umcBillingGuide} className={linkClass}>UMC billing and insurance</a>

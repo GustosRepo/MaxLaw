@@ -18,6 +18,10 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 Run `npm run lint`, `npx tsc --noEmit`, `npm run build`, and `npm test` to verify changes. The regression suite uses Playwright Chromium and mocks email/third-party requests. Install its browser with `npx playwright install chromium` when needed. Node 22 is the version used for the current checks.
 
+## Visuals for Resources articles
+
+Use a real photo when the article needs to show an actual person, place or event. Confirm permission or licensing and include any required credit. Prefer an original diagram when it can explain a process, comparison or sequence. Use AI-generated images sparingly for illustrations and identify them in a visible caption. Give informative visuals descriptive alt text and keep essential instructions available as article text. Link primary sources near legal claims and verify any legal review credit before publishing it.
+
 ## Contact-form spam protection
 
 The consultation and press forms use reCAPTCHA v3. Set `NEXT_PUBLIC_RECAPTCHA_SITE_KEY` to the public site key and `RECAPTCHA_SECRET_KEY` to the private secret in `.env.local` and the hosting environment. Keep the secret out of Git and never prefix it with `NEXT_PUBLIC_`. Rebuild after setting the public key; restart/redeploy after configuring the server secret. No new database, storage or scheduled job is needed.

@@ -8,13 +8,13 @@ import Breadcrumbs from '../../components/Breadcrumbs'
 
 const { path, title, description, date, dateLabel } = rearEndCollisionGuide
 const canonical = `${SITE_URL}${path}`
-const photo = {
-  src: '/content/car-accident2.png',
-  width: 640,
-  height: 426,
-  alt: 'Two cars on a road after a rear-end collision',
+const diagram = {
+  src: '/content/rear-end-chain-reaction-example.webp',
+  width: 1200,
+  height: 680,
+  alt: 'Example of two impacts in one lane. The rear car hits the middle car first, then the middle car hits the front car.',
 }
-const photoUrl = `${SITE_URL}${photo.src}`
+const diagramUrl = `${SITE_URL}${diagram.src}`
 const linkClass = 'text-[#f1d47f] underline underline-offset-4 hover:text-white'
 
 export const metadata: Metadata = {
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
     description,
     url: canonical,
     siteName: FIRM_NAME,
-    images: [{ url: photoUrl, width: photo.width, height: photo.height, alt: photo.alt }],
+    images: [{ url: diagramUrl, width: diagram.width, height: diagram.height, alt: diagram.alt }],
   },
-  twitter: { card: 'summary_large_image', title, description, images: [photoUrl] },
+  twitter: { card: 'summary_large_image', title, description, images: [diagramUrl] },
 }
 
 const articleData = {
@@ -41,7 +41,7 @@ const articleData = {
   url: canonical,
   headline: title,
   description,
-  image: photoUrl,
+  image: diagramUrl,
   datePublished: date,
   publisher: { '@type': 'Organization', '@id': BUSINESS_ID, name: FIRM_NAME, url: SITE_URL },
 }
@@ -69,18 +69,6 @@ export default function RearEndCollisionPage() {
             After a rear-end crash, get to safety and seek medical care if you need it. Once you’re safe, save the incident number, any original photos or video, and the names of people who saw the crash. If an insurance adjuster calls, note who called and what they’re asking for. Those details can help you explain what happened if the drivers disagree.
           </p>
 
-          <figure>
-            <Image
-              src={photo.src}
-              width={photo.width}
-              height={photo.height}
-              alt={photo.alt}
-              sizes="(max-width: 680px) calc(100vw - 40px), 640px"
-              className="h-auto w-full max-w-[640px] rounded-xl"
-            />
-            <figcaption className="mt-2 text-sm text-white/60">Illustrative photo</figcaption>
-          </figure>
-
           <section>
             <h2>Who is at fault when someone hits you from behind?</h2>
             <p>
@@ -95,6 +83,16 @@ export default function RearEndCollisionPage() {
 
           <section>
             <h2>What evidence is worth saving right away?</h2>
+            <figure>
+              <Image
+                src={diagram.src}
+                width={diagram.width}
+                height={diagram.height}
+                alt={diagram.alt}
+                sizes="(min-width: 832px) 768px, (min-width: 768px) calc(100vw - 64px), calc(100vw - 40px)"
+                className="h-auto w-full rounded-xl"
+              />
+            </figure>
             <ul className="list-disc space-y-3 pl-6 marker:text-[#d4af37]">
               <li><strong className="text-white">The order of events.</strong> Write down what you remember while it’s fresh. If you felt two impacts, record which came first and where your vehicle was in relation to the others. Mark details you’re unsure about.</li>
               <li><strong className="text-white">Photos and video.</strong> If you can do so safely, take photos of the damage, lane markings, vehicle positions, and nearby signs. Export dashcam video before the device records over it and keep the original file. Note where you saw any nearby cameras and when the crash happened so you can ask the operator whether footage exists.</li>

@@ -1,4 +1,4 @@
-**Review status** — Source-checked draft for Corrina. Attorney review and publication are pending.
+**Review status** — Source-checked draft for Corrina. Attorney review remains unconfirmed. [Published article](https://www.maxlawnv.com/resources/truck-accident-evidence-nevada)
 
 ## SEO metadata — review only
 
@@ -11,7 +11,7 @@
 | Secondary keywords | truck evidence preservation Nevada; ELD crash records; truck ECM evidence; carrier maintenance records |
 | Search intent | Informational: identifying and preserving evidence |
 | Supporting practice page | `/practice/truck-accidents` |
-| Lead and social image | `/content/las-vegas-truck-accident-evidence.webp` |
+| Article and social image | `/content/truck-crash-records-explained.webp` |
 | Source-check date | November 30, 2026 |
 
 <!-- BEGIN PROPOSED ARTICLE -->
@@ -20,20 +20,12 @@
 
 Save your original photos and video, write down the crash location and keep the police incident number and tow paperwork. If a business camera or the truck’s onboard systems may have captured information, tell your attorney where to look. The trucking company, a camera owner and a repair shop may each hold records that help answer different questions about the crash.
 
-![White semi-truck and trailer parked in front of desert mountains](../../public/content/las-vegas-truck-accident-evidence.webp)
-
-*AI-generated illustration.*
-
 ## What you can save yourself
 
 - **Crash details.** Write down the date, approximate time, direction of travel and nearest exit or cross street. If the crash was on I-15, include the exit or mile marker if you know it. Save the incident number and responding agency’s name.
 - **Vehicle identifiers.** Keep full photos of the tractor and trailer if you already have them. A plate, unit number or U.S. Department of Transportation (USDOT) number may help identify the vehicle or carrier.
 - **Original files and witness details.** Save the original dashcam clip and photos, along with the names and contact details of witnesses. Make a note of nearby businesses whose cameras might have had a view of the crash.
 - **Tow, repair and claim paperwork.** Keep the tow receipt or storage address, repair estimates, insurance messages and treatment records. If a repair or disposal is already scheduled, tell your attorney so they can evaluate whether an inspection is needed.
-
-![Dashcam and memory card beside a folder and notebook](../../public/content/truck-accident-evidence-checklist.webp)
-
-*AI-generated illustration of items you can use to save footage and organize crash records.*
 
 If you have a USDOT number, enter it in the Federal Motor Carrier Safety Administration’s free Company Snapshot search. You can also search by company name. Save the result as a lead for identifying the carrier. The company’s role in the crash depends on what the investigation finds. [FMCSA Company Snapshot](https://safer.fmcsa.dot.gov/companysnapshot.aspx).
 
@@ -54,6 +46,8 @@ The evidence needed depends on the issues being investigated. A brake-failure al
 Use the table to flag likely record holders. Availability depends on the vehicle, the equipment and the records each holder kept.
 
 ## ELD records, vehicle event data and video are different
+
+![Driver logs can show driving time and periods off duty. Truck event data can show speed if recorded. Video can show vehicle movements within the camera’s view.](../../public/content/truck-crash-records-explained.webp)
 
 ### Electronic logging devices
 

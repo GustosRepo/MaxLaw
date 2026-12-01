@@ -8,19 +8,18 @@ import Breadcrumbs from '../../components/Breadcrumbs'
 
 const { path, title, description, date, dateLabel } = truckAccidentEvidenceGuide
 const canonical = `${SITE_URL}${path}`
-const leadImage = {
-  src: '/content/las-vegas-truck-accident-evidence.webp',
-  width: 1440,
-  height: 811,
-  alt: 'White semi-truck and trailer parked in front of desert mountains',
+const diagram = {
+  src: '/content/truck-crash-records-explained.webp',
+  width: 1200,
+  height: 680,
+  alt: 'Driver logs can show driving time and periods off duty. Truck event data can show speed if recorded. Video can show vehicle movements within the camera’s view.',
 }
 const socialImage = {
-  url: `${SITE_URL}${leadImage.src}`,
-  width: leadImage.width,
-  height: leadImage.height,
-  alt: leadImage.alt,
+  url: `${SITE_URL}${diagram.src}`,
+  width: diagram.width,
+  height: diagram.height,
+  alt: diagram.alt,
 }
-const imageSizes = '(min-width: 832px) 768px, (min-width: 768px) calc(100vw - 64px), calc(100vw - 40px)'
 const linkClass = 'text-[#f1d47f] underline underline-offset-4 hover:text-white'
 const tableClass = 'w-full border-collapse text-left text-sm leading-relaxed [&_td]:align-top [&_th]:align-top [&_td]:px-2 [&_th]:px-2 [&_td]:py-2.5 [&_th]:py-2.5 [&_tr]:border-b [&_tr]:border-white/15 sm:[&_td]:px-3 sm:[&_th]:px-3'
 const driverLogsRule = 'https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-A/section-395.8'
@@ -106,11 +105,6 @@ export default function TruckAccidentEvidencePage() {
         <div className="space-y-8 text-lg leading-relaxed text-white/85 [&_h2]:mb-3 [&_h2]:text-2xl [&_h2]:font-semibold [&_h2]:text-white [&_section]:space-y-3">
           <p>Save your original photos and video, write down the crash location and keep the police incident number and tow paperwork. If a business camera or the truck’s onboard systems may have captured information, tell your attorney where to look. The trucking company, a camera owner and a repair shop may each hold records that answer different questions about the crash.</p>
 
-          <figure>
-            <Image src={leadImage.src} width={leadImage.width} height={leadImage.height} alt={leadImage.alt} sizes={imageSizes} fetchPriority="high" loading="eager" className="h-auto w-full rounded-xl" />
-            <figcaption className="mt-2 text-sm text-white/65">AI-generated illustration.</figcaption>
-          </figure>
-
           <section>
             <h2>What you can save yourself</h2>
             <ul className="list-disc space-y-2 pl-5">
@@ -119,10 +113,6 @@ export default function TruckAccidentEvidencePage() {
               <li><strong>Original files and witness details.</strong> Save original dashcam clips and photos, along with witness names and contact details. Make a note of businesses whose cameras might have had a view of the crash.</li>
               <li><strong>Tow, repair and claim paperwork.</strong> Keep the tow receipt or storage address, repair estimates, insurance messages and treatment records. If a repair or disposal is already scheduled, tell your attorney so they can evaluate whether an inspection is needed.</li>
             </ul>
-            <figure className="py-2">
-              <Image src="/content/truck-accident-evidence-checklist.webp" width={1120} height={631} alt="Dashcam and memory card beside a folder and notebook" sizes={imageSizes} className="h-auto w-full rounded-xl" />
-              <figcaption className="mt-2 text-sm text-white/65">AI-generated illustration of items you can use to save footage and organize crash records.</figcaption>
-            </figure>
             <p>
               Search by USDOT number or company name in the Federal Motor Carrier Safety Administration’s free Company Snapshot. Save the result as a lead for identifying the carrier. The company’s role in the crash depends on what the investigation finds.{' '}
               <a href="https://safer.fmcsa.dot.gov/companysnapshot.aspx" className={linkClass}>FMCSA Company Snapshot</a>
@@ -145,6 +135,16 @@ export default function TruckAccidentEvidencePage() {
 
           <section>
             <h2>Driver logs, vehicle event data and video</h2>
+            <figure>
+              <Image
+                src={diagram.src}
+                width={diagram.width}
+                height={diagram.height}
+                alt={diagram.alt}
+                sizes="(min-width: 832px) 768px, (min-width: 768px) calc(100vw - 64px), calc(100vw - 40px)"
+                className="h-auto w-full rounded-xl"
+              />
+            </figure>
             <p>
               <strong>Electronic logging devices.</strong> An electronic logging device (ELD) records a driver’s duty status where federal rules require its use. Investigators can use the entries to check driving time and periods off duty. Whether a driver had to use an ELD depends on the trip and any applicable exceptions.{' '}
               <a href={driverLogsRule} className={linkClass}>49 CFR 395.8(a)</a>

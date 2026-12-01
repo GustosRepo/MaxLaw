@@ -1,5 +1,13 @@
 export const RESOURCES_PATH = '/resources'
 
+export const truckAccidentEvidenceGuide = {
+  path: `${RESOURCES_PATH}/truck-accident-evidence-nevada`,
+  title: 'What Evidence Should You Save After a Las Vegas Truck Accident?',
+  description: 'Learn what to save after a Las Vegas truck crash, where to look for video and carrier records, and how federal retention rules vary by record.',
+  date: '2026-11-30',
+  dateLabel: 'Sources checked November 30, 2026',
+}
+
 export const carAccidentMedicalBillsGuide = {
   path: `${RESOURCES_PATH}/medical-bills-after-nevada-car-accident`,
   title: 'Who Pays Medical Bills After a Nevada Car Accident?',
@@ -24,4 +32,4 @@ export const rearEndCollisionGuide = {
   dateLabel: 'November 23, 2026',
 }
 
-export const resourceGuides = [carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const resourceGuides = [truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

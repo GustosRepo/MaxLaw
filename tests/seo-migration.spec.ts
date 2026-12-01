@@ -130,13 +130,14 @@ test('sitemap contains only direct canonical public pages', async ({ request }) 
   const xml = await response.text();
   expect(xml).not.toContain('<lastmod>');
   const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-  expect(urls).toHaveLength(42);
+  expect(urls).toHaveLength(43);
   expect(urls).toContain(`${origin}${beckmanPath}`);
   expect(urls).toContain(`${origin}/criminal-defense`);
   expect(urls).toContain(`${origin}/resources`);
   expect(urls).toContain(`${origin}/resources/las-vegas-car-accident-report`);
   expect(urls).toContain(`${origin}/resources/medical-bills-after-nevada-car-accident`);
   expect(urls).toContain(`${origin}/resources/rear-end-collision-las-vegas`);
+  expect(urls).toContain(`${origin}/resources/truck-accident-evidence-nevada`);
   expect(new Set(urls).size).toBe(urls.length);
   const titles = new Set<string>();
   for (const url of urls) {

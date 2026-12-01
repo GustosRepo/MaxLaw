@@ -1,5 +1,6 @@
 import React from 'react'
 import { SITE_URL } from '@/lib/constants'
+import { truckAccidentEvidenceGuide } from '@/lib/resources'
 import PracticeStructuredData from '../PracticeStructuredData'
 import Link from 'next/link'
 import { PracticeBreadcrumbs, PracticeFaqSection, type PracticeFaq } from '../PracticePageExtras'
@@ -104,6 +105,11 @@ export default function TruckAccidentsPage() {
         <p className="text-white/80 leading-relaxed mb-3">We engage accident reconstructionists and industry experts, obtain ELD and maintenance records, and pursue every available source of compensation.</p>
         <p className="text-white/80 leading-relaxed">Call <a href="tel:17027788883" className="inline-flex items-center rounded-xl bg-gradient-to-r from-[#d4af37] to-[#c5a467] px-3 py-1.5 text-sm font-bold text-[#0e0e0e] no-underline shadow-[0_8px_22px_rgba(212,175,55,0.18)]">702-778-8883</a> or use our contact form.</p>
       </section>
+
+      <p className="mb-8 text-white/80">
+        See what you can save yourself and which records may be held by a trucking company in our{' '}
+        <Link href={truckAccidentEvidenceGuide.path} className="text-[#f1d47f] underline underline-offset-4 hover:text-white">Las Vegas truck accident evidence guide</Link>.
+      </p>
 
       <PracticeFaqSection title="Truck Accident Questions" faqs={truckAccidentFaqs} />
 

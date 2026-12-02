@@ -10,13 +10,15 @@ The primary strategy reference is [MAXLAW_CAR_TRUCK_ACCIDENT_CONTENT_AUDIT.md](.
 
 Each article file contains editorial SEO metadata, a complete proposed public article between clearly marked boundaries, source verification details and a separate legal-review section. The metadata, research notes and review questions are not proposed public-facing copy. Public article text includes natural links to existing Max Law pages and official sources.
 
-Corrina can collect edits and coordinate Marc’s legal review. Administrative review and attorney review should be recorded separately. Approval of a draft for the next phase does not itself authorize deployment. Public author/reviewer attribution and publication dates remain unassigned.
+Corrina can collect edits and coordinate Marc’s legal review. Record editorial review and attorney review separately. Confirm public attribution and the publication date for each remaining draft at release.
 
-## Recommended release order
+## Next article for review
 
-**Start with the rear-end collision guide (06).** Max Law received one click on its current car accident page in the 16-month Search Console export and was absent from both Google AI answers tested for an unbranded rear-end lawyer question. Six of the eight firms in the AI Overview were cited through dedicated rear-end pages. That comparison supports choosing a more specific first topic. It does not establish why Google selected any firm.
+**December 1 update.** The rear-end collision (06), crash-report (01), medical-bills (02), and truck-evidence (03) guides are included in the site’s Resources section.
 
-Follow with **the crash report guide (01)** and **the medical bills guide (02)**. These support the reader’s next tasks after a crash. Link the guides from the car accident practice page once the relevant destinations are live. Track impressions and clicks for each page in Search Console, and repeat the same rear-end prompt in Google AI Mode, ChatGPT Search, and Gemini.
+**Review the rental car guide (05) next.** It supports the first-priority car accident practice by answering rental insurance and visitor questions. The car accident practice page targets people looking for a lawyer, including the mapped phrase “Las Vegas rental car accident lawyer.” Confirm the current federal rental-law text and have Marc review the coverage and liability language before publication. [SEO priority plan](../../SEO_PRIORITY_PLAN.md)
+
+**Defer the truck liability guide (04).** It complements the truck evidence guide and can return to the queue when truck accident content is a priority.
 
 ## The six articles
 
@@ -108,4 +110,4 @@ Completed in preparation of this packet: full-article drafting, proofreading for
 
 The November 13 checks covered the original five articles. They confirmed one public H1 per article, separate reviewer sections, and working local packet links. The 11 cited Nevada Legislature, court-rule, and GPO pages returned 200 with the expected anchors, and federal regulation links were checked through the web reader. The access and federal rental-code qualifications above apply to that original review.
 
-All approval boxes above are intentionally blank. The next phase is website implementation only after the required review and separate implementation authorization. This packet has not been emailed or otherwise sent to anyone, and **nothing has been published**.
+The checklists record review decisions for the packet drafts. The rental car and truck liability drafts are awaiting review. See the next article section above for the current Resources list.

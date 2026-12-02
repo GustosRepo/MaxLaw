@@ -1,6 +1,6 @@
 # Max Law SEO Priorities
 
-November 7, 2026
+November 7, 2026 · Editorial priorities updated December 1, 2026
 
 **Keep car accidents first, premises liability and slip-and-fall second, and brain/spine as a secondary opportunity.** All three pages are updated and live. The next work is to measure those releases and address specific problems revealed by the results.
 
@@ -36,7 +36,13 @@ These are observed page totals, not monthly market demand or proof that any part
 
 Broad injury, injury lawyer near me and injury attorney remain approved client targets, with the homepage as the broad service owner. Marc's biography retains named-attorney searches. The expanded settlement page supports the car page. Other existing practice pages, service-area information and the statistics resource retain their current owners in the map and have **Maintain** status. Maintain describes the current work status of an existing page; these approved searches continue to be monitored.
 
-The crash-report and fault guides remain **Later** briefs. New Henderson/Summerlin pages and broader regional expansion also remain later decisions. Keyword wording alone is not a reason to add a page. Existing Henderson/Summerlin variants keep their current service-page owners.
+The crash-report guide is included in Resources. The standalone Nevada car accident fault guide remains a **Later** brief. New Henderson/Summerlin pages and broader regional expansion also remain later decisions. Existing Henderson/Summerlin variants keep their current service-page owners.
+
+## Next resource article
+
+Review **Rental Car Accident in Las Vegas: Insurance and Next Steps** next with Corrina and Marc. It answers questions about rental coverage, which documents to save, and what visitors should do after a crash. The car accident practice page remains the target for “Las Vegas car accident lawyer” and “Las Vegas rental car accident lawyer.” Once the guide is approved and published, link it with the car accident practice page and point readers to the crash-report and medical-bills guides where relevant. [Rental car draft and legal-review notes](content-review/2026-11-car-truck-articles/05-las-vegas-rental-car-accidents.md)
+
+Defer **Who May Be Liable After a Nevada Truck Accident?** Truck accident keywords are marked **Maintain**. The existing truck accident practice page and evidence guide cover the current truck content work. [Article review packet](content-review/2026-11-car-truck-articles/CORRINA_REVIEW_SUMMARY.md)
 
 ## How to use the keyword numbers
 

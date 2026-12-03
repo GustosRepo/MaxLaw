@@ -2,7 +2,7 @@ import React from 'react'
 import Link from 'next/link'
 import Breadcrumbs from '../../components/Breadcrumbs'
 import { TOTAL_RECOVERED_DISPLAY } from '@/lib/constants'
-import { carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide } from '@/lib/resources'
+import { carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide, rentalCarGuide } from '@/lib/resources'
 
 export default function CarAccidentsPageClient() {
   const breadcrumbItems = [
@@ -44,7 +44,7 @@ export default function CarAccidentsPageClient() {
               <li>Be careful with recorded statements before you understand your rights</li>
             </ul>
             <p className="text-white/80 mb-4">
-              If you were hit from behind, read <Link href={rearEndCollisionGuide.path} className="text-[#d4af37] underline">what to do after a rear-end collision in Las Vegas</Link> for tips on documenting the order of impacts and handling insurer calls.
+              If you were hit from behind, read <Link href={rearEndCollisionGuide.path} className="text-[#d4af37] underline">what to do after a rear-end collision in Las Vegas</Link> for tips on documenting the order of impacts and handling insurer calls. If a rental vehicle was involved, see our <Link href={rentalCarGuide.path} className="text-[#d4af37] underline">Las Vegas rental car accident guide</Link>.
             </p>
 
             <h3 className="text-lg font-semibold mb-3">Records After a Las Vegas Crash</h3>

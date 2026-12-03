@@ -32,4 +32,20 @@ export const rearEndCollisionGuide = {
   dateLabel: 'November 23, 2026',
 }
 
-export const resourceGuides = [truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const rentalCarGuide = {
+  path: `${RESOURCES_PATH}/rental-car-accident-las-vegas`,
+  title: 'Rental Car Accident in Las Vegas: Insurance and Next Steps',
+  description: 'Learn what to save after a Las Vegas rental car crash, which coverage documents matter, and what visitors should ask before signing a release.',
+  date: '2026-12-01',
+  dateLabel: 'December 1, 2026',
+}
+
+export const hitAndRunGuide = {
+  path: `${RESOURCES_PATH}/las-vegas-hit-and-run`,
+  title: 'What to Do After a Hit-and-Run in Las Vegas',
+  description: 'Hurt in a Las Vegas hit-and-run? Find out where to report it, what evidence to save, and what to ask your insurer if the driver is never found.',
+  date: '2026-12-02',
+  dateLabel: 'December 2, 2026',
+}
+
+export const resourceGuides = [hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

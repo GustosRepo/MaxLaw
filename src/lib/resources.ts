@@ -48,4 +48,12 @@ export const hitAndRunGuide = {
   dateLabel: 'December 2, 2026',
 }
 
-export const resourceGuides = [hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const lostWagesGuide = {
+  path: `${RESOURCES_PATH}/lost-wages-las-vegas-car-accident`,
+  title: 'How Do I Prove Lost Wages After a Las Vegas Car Accident?',
+  description: 'Missed shifts after a Las Vegas crash? See how to document lost hours, tips and paid leave, and what to ask your employer to confirm.',
+  date: '2026-12-03',
+  dateLabel: 'December 3, 2026',
+}
+
+export const resourceGuides = [lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

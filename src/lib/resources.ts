@@ -56,4 +56,12 @@ export const lostWagesGuide = {
   dateLabel: 'December 3, 2026',
 }
 
-export const resourceGuides = [lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const carAccidentFeesGuide = {
+  path: `${RESOURCES_PATH}/car-accident-lawyer-fees-las-vegas`,
+  title: 'How Much Does a Car Accident Lawyer Cost in Las Vegas?',
+  description: 'See how Max Law calculates its contingency fee on a car accident recovery, when case expenses are deducted, and what to ask at a free consultation.',
+  date: '2026-12-07',
+  dateLabel: 'December 7, 2026',
+}
+
+export const resourceGuides = [carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

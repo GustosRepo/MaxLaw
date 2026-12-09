@@ -64,4 +64,13 @@ export const carAccidentFeesGuide = {
   dateLabel: 'December 7, 2026',
 }
 
-export const resourceGuides = [carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const crashCameraGuide = {
+  path: `${RESOURCES_PATH}/las-vegas-car-accident-camera-footage`,
+  title: 'How Can I Get Camera Footage of My Las Vegas Car Accident?',
+  seoTitle: 'How to Find Camera Footage After a Las Vegas Car Accident',
+  description: 'Can you get video of a Las Vegas crash? Learn what Nevada traffic cameras record, who else may have footage, and how to ask someone to save a clip.',
+  date: '2026-12-09',
+  dateLabel: 'December 9, 2026',
+}
+
+export const resourceGuides = [crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

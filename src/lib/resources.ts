@@ -73,4 +73,22 @@ export const crashCameraGuide = {
   dateLabel: 'December 9, 2026',
 }
 
-export const resourceGuides = [crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const leftTurnGuide = {
+  path: `${RESOURCES_PATH}/left-turn-accident-las-vegas`,
+  title: 'Who Is at Fault in a Las Vegas Left-Turn Accident?',
+  seoTitle: 'Who Is at Fault in a Las Vegas Left-Turn Accident?',
+  description: 'Both drivers remember a green light. See how Nevada’s left-turn rules, the signal each driver saw, and witness accounts can help explain fault in a Las Vegas crash.',
+  date: '2026-12-11',
+  dateLabel: 'December 11, 2026',
+}
+
+export const sideswipeGuide = {
+  path: `${RESOURCES_PATH}/las-vegas-sideswipe-accident`,
+  title: 'How Can I Show Who Changed Lanes in a Las Vegas Sideswipe?',
+  seoTitle: 'How to Prove Who Changed Lanes in a Las Vegas Sideswipe',
+  description: 'When each driver says the other crossed the lane line, see how photos, witness positions, and Nevada’s lane-change rules can help explain a Las Vegas sideswipe.',
+  date: '2026-12-11',
+  dateLabel: 'December 11, 2026',
+}
+
+export const resourceGuides = [sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

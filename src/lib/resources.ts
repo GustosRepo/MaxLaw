@@ -100,4 +100,13 @@ export const chainReactionGuide = {
   dateLabel: 'December 15, 2026',
 }
 
-export const resourceGuides = [chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const insuranceLimitsGuide = {
+  path: `${RESOURCES_PATH}/other-driver-insurance-limits-nevada`,
+  title: 'How Can I Find Out How Much Insurance the Other Driver Has After a Las Vegas Crash?',
+  seoTitle: 'How to Find the Other Driver’s Insurance Limits in Nevada',
+  description: 'After a Las Vegas car accident, learn how to request the other driver’s insurance limits, what a medical authorization covers and how to read a 25/50/20 policy.',
+  date: '2026-12-15',
+  dateLabel: 'December 15, 2026',
+}
+
+export const resourceGuides = [insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

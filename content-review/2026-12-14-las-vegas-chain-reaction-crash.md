@@ -1,6 +1,6 @@
 ## Review status
 
-Draft prepared December 14, 2026, for Marc’s review. Corrina Esquivel sent this revised copy to Gus and Marc on December 14, 2026. Marc’s approval is unconfirmed. Unpublished.
+Draft prepared December 14, 2026, for Marc’s review. Corrina Esquivel sent this revised copy to Gus and Marc on December 14, 2026. Gus authorized publication on December 15, 2026. [Published December 15](https://www.maxlawnv.com/resources/las-vegas-chain-reaction-crash).
 
 Sources checked December 14, 2026, and rechecked December 15 against Corrina’s revisions. The Nevada Legislature links below cover following distance and comparative negligence. *Nehls v. Leonard* involved two cars and addresses whether a rear-end impact alone establishes negligence. The three-car example on I-15 is hypothetical. Report and photo request instructions come from Nevada State Police Highway Patrol.
 

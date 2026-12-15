@@ -91,4 +91,13 @@ export const sideswipeGuide = {
   dateLabel: 'December 11, 2026',
 }
 
-export const resourceGuides = [sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const chainReactionGuide = {
+  path: `${RESOURCES_PATH}/las-vegas-chain-reaction-crash`,
+  title: 'Am I at Fault If I Was Pushed Into the Car Ahead in Las Vegas?',
+  seoTitle: 'Is the Middle Driver at Fault in a Las Vegas 3-Car Crash?',
+  description: 'Were you pushed into the car ahead in Las Vegas? See how dashcam footage, witness accounts and Nevada law can help sort out fault in a three-car crash.',
+  date: '2026-12-15',
+  dateLabel: 'December 15, 2026',
+}
+
+export const resourceGuides = [chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

@@ -1,6 +1,6 @@
 # Article delivery and review tracker
 
-Updated December 11, 2026. Article numbers follow the correspondence with Marc. Draft filenames use a separate numbering sequence.
+Updated December 15, 2026. Article numbers follow the correspondence with Marc. Draft filenames use a separate numbering sequence.
 
 | Article date | Article # | Working copy | Delivery to Marc | LexisNexis review request | Submission confirmed | Revised copy received | Marc’s approval | Publication |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9,6 +9,7 @@ Updated December 11, 2026. Article numbers follow the correspondence with Marc. 
 | Dec 3, 2026 | 3 | [How Do I Prove Lost Wages After a Las Vegas Car Accident?](2026-12-03-lost-wages.md) | Delivery date unconfirmed | Request date unconfirmed | Confirmed by returned Lexis review | Revised copy received Dec 4 | Approval confirmed Dec 4 | [Published Dec 4](https://www.maxlawnv.com/resources/lost-wages-las-vegas-car-accident) |
 | Dec 9, 2026 | — | [Who Is at Fault in a Las Vegas Left-Turn Accident?](2026-12-09-las-vegas-left-turn-accident.md) | Revised copy sent to Marc Dec 10 | — | — | [Received from Corrina Dec 10](2026-12-09-las-vegas-left-turn-accident.md) | No separate reply recorded | [Published Dec 11](https://www.maxlawnv.com/resources/left-turn-accident-las-vegas) with Gus’s authorization |
 | Dec 10, 2026 | — | [How Can I Show Who Changed Lanes in a Las Vegas Sideswipe?](2026-12-10-las-vegas-sideswipe-accident.md) | Revised copy sent to Marc Dec 10 | — | — | [Received from Corrina Dec 10](2026-12-10-las-vegas-sideswipe-accident.md) | No separate reply recorded | [Published Dec 11](https://www.maxlawnv.com/resources/las-vegas-sideswipe-accident) with Gus’s authorization |
+| Dec 14, 2026 | — | [Am I at Fault If I Was Pushed Into the Car Ahead in Las Vegas?](2026-12-14-las-vegas-chain-reaction-crash.md) | Revised copy sent to Marc Dec 14 | — | — | [Received from Corrina Dec 14](2026-12-14-las-vegas-chain-reaction-crash.md) | No separate reply recorded | Unpublished |
 
 Marc withdrew the [recorded-statement draft](withdrawn/2026-12-09-recorded-statement-car-accident.md) from the December 9 slot.
 

@@ -109,4 +109,13 @@ export const insuranceLimitsGuide = {
   dateLabel: 'December 15, 2026',
 }
 
-export const resourceGuides = [insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const totalLossOfferGuide = {
+  path: `${RESOURCES_PATH}/las-vegas-total-loss-offer`,
+  title: 'What If My Insurer’s Offer for My Totaled Car Is Too Low After a Las Vegas Crash?',
+  seoTitle: 'How to Check a Total Loss Offer After a Las Vegas Crash',
+  description: 'Learn how to check your own insurer’s total loss offer after a Las Vegas crash, from mileage and comparable cars to taxes and deductions.',
+  date: '2026-12-16',
+  dateLabel: 'December 16, 2026',
+}
+
+export const resourceGuides = [totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

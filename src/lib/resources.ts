@@ -118,4 +118,13 @@ export const totalLossOfferGuide = {
   dateLabel: 'December 16, 2026',
 }
 
-export const resourceGuides = [totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const collisionDeductibleGuide = {
+  path: `${RESOURCES_PATH}/las-vegas-collision-deductible`,
+  title: 'How Do I Get My Deductible Back After a Las Vegas Car Accident?',
+  seoTitle: 'Getting Your Deductible Back After a Las Vegas Crash',
+  description: 'Learn what to ask your own insurer after a Las Vegas crash and how a partial recovery can affect how much of your collision deductible you get back.',
+  date: '2026-12-17',
+  dateLabel: 'December 17, 2026',
+}
+
+export const resourceGuides = [collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

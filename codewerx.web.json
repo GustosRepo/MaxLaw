@@ -53,6 +53,10 @@
         "policy": "opt-in",
         "purpose": "Optional chat following consent."
       },
+      "package:@sentry/nextjs": {
+        "policy": "opt-in",
+        "purpose": "Browser diagnostics and sampled session replay after acceptance. Server monitoring is configured separately."
+      },
       "package:@vercel/analytics": {
         "policy": "opt-in",
         "purpose": "Optional measurement only after consent. No active import found."

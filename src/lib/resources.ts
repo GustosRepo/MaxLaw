@@ -127,4 +127,13 @@ export const collisionDeductibleGuide = {
   dateLabel: 'December 17, 2026',
 }
 
-export const resourceGuides = [collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const repairEstimateGuide = {
+  path: `${RESOURCES_PATH}/las-vegas-repair-estimate`,
+  title: 'Can the Body Shop Charge More Than the Estimate After a Las Vegas Crash?',
+  seoTitle: 'Extra Body Shop Charges After a Las Vegas Car Accident',
+  description: 'What happens if a Las Vegas body shop finds hidden crash damage? Learn when Nevada requires notice and what to check before approving more work.',
+  date: '2026-12-18',
+  dateLabel: 'December 18, 2026',
+}
+
+export const resourceGuides = [repairEstimateGuide, collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

@@ -58,7 +58,7 @@ export default function ResultsPage() {
                   { title: 'Successful trial verdict', desc: 'Not guilty verdict after jury trial for a high-profile criminal case.' },
                 ].map((r) => (
                   <article key={r.title} className="rounded-2xl p-5 bg-gradient-to-br from-white/3 to-transparent border border-white/8 card-hover">
-                    <h3 className="text-lg font-semibold text-white">{r.title}</h3>
+                    <h2 className="text-lg font-semibold text-white">{r.title}</h2>
                     <p className="text-sm text-white/80 mt-2">{r.desc}</p>
                     <div className="mt-4 text-xs text-white/70">Outcome details available on request</div>
                   </article>

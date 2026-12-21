@@ -21,7 +21,6 @@ export default function Footer() {
             target="_blank"
             rel="noopener noreferrer nofollow"
             className="hover:text-white/90 whitespace-nowrap"
-            aria-label="Website designed and developed by Code Werx"
           >Made by <span className="text-white">Code Werx</span></a>
         </div>
       </div>

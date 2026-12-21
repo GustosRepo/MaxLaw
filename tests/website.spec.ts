@@ -38,6 +38,7 @@ test('footer credit uses its visible text as its accessible name', async ({ page
     await expect(credit).toHaveCount(0);
     await page.setViewportSize({ width: 844, height: 390 });
   }
+  await expect(credit).toHaveCount(1);
   await expect(credit).toBeVisible();
   await expect(credit).toHaveText('Made by Code Werx');
   await expect(credit).toHaveAccessibleName('Made by Code Werx');

@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { existsSync, readdirSync } from 'node:fs';
 import redirects from './fixtures/seo-migration-redirects.json';
 
 const origin = 'https://www.maxlawnv.com';
@@ -130,7 +131,11 @@ test('sitemap contains only direct canonical public pages', async ({ request }) 
   const xml = await response.text();
   expect(xml).not.toContain('<lastmod>');
   const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-  expect(urls).toHaveLength(43);
+  const guideUrls = readdirSync('src/app/resources')
+    .filter(slug => existsSync(`src/app/resources/${slug}/page.tsx`))
+    .map(slug => `${origin}/resources/${slug}`);
+  expect(urls.filter(url => url.startsWith(`${origin}/resources/`)).sort()).toEqual(guideUrls.sort());
+  expect(urls).toHaveLength(39 + guideUrls.length); // Includes the Resources index.
   expect(urls).toContain(`${origin}${beckmanPath}`);
   expect(urls).toContain(`${origin}/criminal-defense`);
   expect(urls).toContain(`${origin}/resources`);

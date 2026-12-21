@@ -38,6 +38,10 @@ run() {
   if "$@" > "$report/$label.log" 2>&1; then record PASS "$label"; return 0; fi
   failed=1
   record FAIL "$label"
+  if [[ "$label" == browser ]]; then
+    # Keep synthetic browser diagnostics visible without uploading traces or service logs.
+    tail -n 400 "$report/browser.log"
+  fi
   return 1
 }
 scan() {

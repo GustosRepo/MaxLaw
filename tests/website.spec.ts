@@ -1,3 +1,4 @@
+import { AHREFS_SITE_ID } from '../src/lib/ahrefs-site';
 import { test, expect, type Page } from '@playwright/test';
 
 async function fillInquiry(page: Page, press = false) {
@@ -86,7 +87,7 @@ test('Ahrefs loads with consent and reports only the page path', async ({ page, 
   await page.getByRole('button', { name: 'Accept', exact: true }).click();
   await expect(script).toHaveCount(1);
   await expect(script).toHaveAttribute('async', '');
-  await expect(script).toHaveAttribute('data-key', 'qFRUo4ZbMGsk8I3K4KP+IA');
+  await expect(script).toHaveAttribute('data-key', AHREFS_SITE_ID);
   await expect(script).toHaveAttribute('data-no-pageview-auto', '');
   await expect.poll(() => pageViews).toEqual([`${baseURL}/contact`]);
 

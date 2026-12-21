@@ -136,4 +136,13 @@ export const repairEstimateGuide = {
   dateLabel: 'December 18, 2026',
 }
 
-export const resourceGuides = [repairEstimateGuide, collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const parkedCarGuide = {
+  path: `${RESOURCES_PATH}/hit-parked-car-las-vegas`,
+  title: 'Is Leaving a Note Enough If I Hit a Parked Car in Las Vegas?',
+  seoTitle: 'Hit a Parked Car in Las Vegas? What to Leave in a Note',
+  description: 'A phone number alone won’t do. Learn what Nevada requires in a note after you hit a parked car and when you also need to report the crash.',
+  date: '2026-12-21',
+  dateLabel: 'December 21, 2026',
+}
+
+export const resourceGuides = [parkedCarGuide, repairEstimateGuide, collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

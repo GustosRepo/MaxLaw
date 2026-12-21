@@ -30,6 +30,19 @@ test.beforeEach(async ({ page }) => {
   });
 });
 
+test('footer credit uses its visible text as its accessible name', async ({ page, isMobile }) => {
+  await page.goto('/');
+  const credit = page.locator('footer a[href="https://code-werx.com"]');
+  if (isMobile) {
+    await expect(page.locator('footer a[href^="tel:"]')).toBeVisible();
+    await expect(credit).toHaveCount(0);
+    await page.setViewportSize({ width: 844, height: 390 });
+  }
+  await expect(credit).toBeVisible();
+  await expect(credit).toHaveText('Made by Code Werx');
+  await expect(credit).toHaveAccessibleName('Made by Code Werx');
+});
+
 test('Reject blocks analytics/chat and contact remains usable', async ({ page }) => {
   await page.goto('/contact');
   const analyticsAndChat = page.locator('script[src*="googletagmanager"],script[src*="analytics.ahrefs.com"],script[src*="apexchat"]');
@@ -176,6 +189,13 @@ test('main pages render without overflow, duplicate headings, nested main or bro
     await page.goto(route);
     await expect(page.locator('h1')).toHaveCount(1);
     await expect(page.locator('main main')).toHaveCount(0);
+    if (route === '/results') {
+      const cards = page.getByRole('article');
+      await expect(cards.first()).toBeVisible();
+      for (const card of await cards.all()) {
+        await expect(card.getByRole('heading', { level: 2 })).toBeVisible();
+      }
+    }
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
     if (route === '/') {
       await expect(page.locator('#results')).toHaveCount(1);

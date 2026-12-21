@@ -1,6 +1,6 @@
 # Article delivery and review tracker
 
-Updated December 15, 2026. Article numbers follow the correspondence with Marc. Draft filenames use a separate numbering sequence.
+Updated December 21, 2026. Article numbers follow the correspondence with Marc. Draft filenames use a separate numbering sequence.
 
 | Article date | Article # | Working copy | Delivery to Marc | LexisNexis review request | Submission confirmed | Revised copy received | Marc’s approval | Publication |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11,8 +11,15 @@ Updated December 15, 2026. Article numbers follow the correspondence with Marc. 
 | Dec 10, 2026 | — | [How Can I Show Who Changed Lanes in a Las Vegas Sideswipe?](2026-12-10-las-vegas-sideswipe-accident.md) | Revised copy sent to Marc Dec 10 | — | — | [Received from Corrina Dec 10](2026-12-10-las-vegas-sideswipe-accident.md) | No separate reply recorded | [Published Dec 11](https://www.maxlawnv.com/resources/las-vegas-sideswipe-accident) with Gus’s authorization |
 | Dec 14, 2026 | — | [Am I at Fault If I Was Pushed Into the Car Ahead in Las Vegas?](2026-12-14-las-vegas-chain-reaction-crash.md) | Revised copy sent to Marc Dec 14 | — | — | [Received from Corrina Dec 14](2026-12-14-las-vegas-chain-reaction-crash.md) | No separate reply recorded | [Published Dec 15](https://www.maxlawnv.com/resources/las-vegas-chain-reaction-crash) with Gus’s authorization |
 | Dec 15, 2026 | — | [How Can I Find Out How Much Insurance the Other Driver Has After a Las Vegas Crash?](2026-12-15-nevada-car-insurance-policy-limits.md) | Delivery unconfirmed | — | — | [Received from Corrina Dec 15](2026-12-15-nevada-car-insurance-policy-limits.md) | No separate reply recorded | [Published Dec 15](https://www.maxlawnv.com/resources/other-driver-insurance-limits-nevada) with Gus’s authorization |
+| Dec 16, 2026 | — | [What If My Insurer’s Offer for My Totaled Car Is Too Low After a Las Vegas Crash?](2026-12-16-las-vegas-total-loss-offer.md) | Delivery unconfirmed | — | — | [Received from Corrina Dec 16](2026-12-16-las-vegas-total-loss-offer.md) | No separate reply recorded | [Published Dec 16](https://www.maxlawnv.com/resources/las-vegas-total-loss-offer) with Gus’s authorization |
+| Dec 17, 2026 | — | [How Do I Get My Deductible Back After a Las Vegas Car Accident?](2026-12-17-las-vegas-collision-deductible.md) | Delivery unconfirmed | — | — | [Received from Corrina Dec 17](2026-12-17-las-vegas-collision-deductible.md) | No separate reply recorded | [Published Dec 17](https://www.maxlawnv.com/resources/las-vegas-collision-deductible) with Gus’s authorization |
+| Dec 18, 2026 | — | [Can the Body Shop Charge More Than the Estimate After a Las Vegas Crash?](2026-12-18-las-vegas-repair-estimate.md) | Draft prepared | — | — | — | — | Unpublished |
+| Dec 18, 2026 | — | [Was I Allowed to Cross When the Hand Was Flashing in a Las Vegas Crosswalk?](2026-12-18-las-vegas-crosswalk-countdown.md) | Draft prepared | — | — | — | — | Unpublished |
+| Dec 21, 2026 | — | [Is Leaving a Note Enough If I Hit a Parked Car in Las Vegas?](2026-12-21-las-vegas-parked-car.md) | Draft prepared | — | — | — | — | Unpublished |
 
 Marc withdrew the [recorded-statement draft](withdrawn/2026-12-09-recorded-statement-car-accident.md) from the December 9 slot.
+
+Marc Saggese’s December 10, 2026 email sets the editorial guidance for future articles. “Gus, This is wrong – NEVER give a recorded statement or written statement to the at-fault party’s insurance.” Identify whose insurer is involved whenever advising readers about adjuster communications. Keep guidance about a reader’s own coverage separate.
 
 For each Max Law article, cite the Nevada law in effect on the article date next to the claim it supports. When a local ordinance applies, verify the city or unincorporated county jurisdiction and cite the relevant code section. Use the responsible local or state agency’s own guidance for practical steps such as obtaining a report or requesting records. Record the source-check date in the draft’s review notes.
 

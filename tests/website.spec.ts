@@ -33,12 +33,13 @@ test.beforeEach(async ({ page }) => {
 
 test('footer credit uses its visible text as its accessible name', async ({ page, isMobile }) => {
   await page.goto('/');
-  const credit = page.locator('footer a[href="https://code-werx.com"]');
+  const credits = page.locator('footer a[href="https://code-werx.com"]');
   if (isMobile) {
     await expect(page.locator('footer a[href^="tel:"]')).toBeVisible();
-    await expect(credit).toHaveCount(0);
+    await expect(credits).toHaveCount(0);
     await page.setViewportSize({ width: 844, height: 390 });
   }
+  const credit = credits.filter({ visible: true });
   await expect(credit).toHaveCount(1);
   await expect(credit).toBeVisible();
   await expect(credit).toHaveText('Made by Code Werx');

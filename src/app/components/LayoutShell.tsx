@@ -1,15 +1,13 @@
 "use client";
 
 import React from 'react';
-import dynamic from 'next/dynamic';
 import Navbar from './Navbar';
 import LiteNavbar from './LiteNavbar';
+import Footer from './Footer';
+import LiteFooter from './LiteFooter';
+import CookieConsentBanner from './CookieConsentBanner';
 import { useLiteMode } from './LiteModeContext';
 import ClientErrorBoundary from './ClientErrorBoundary';
-
-const Footer = dynamic(() => import('./Footer'), { loading: () => null });
-const LiteFooter = dynamic(() => import('./LiteFooter'), { loading: () => null });
-const CookieConsentBanner = dynamic(() => import('./CookieConsentBanner'), { loading: () => null });
 
 interface LayoutShellProps {
   children: React.ReactNode;

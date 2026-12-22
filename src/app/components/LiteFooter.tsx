@@ -23,7 +23,7 @@ export default function LiteFooter() {
           <CookiePreferencesButton />
         </div>
         <p>© {year} The Law Offices of Saggese &amp; Associates</p>
-        <div className="flex flex-col items-center gap-2 text-white/40">
+        <div className="flex flex-col items-center gap-2 text-white/70">
           <span>Las Vegas, Nevada</span>
           <a href={`tel:${FIRM_PHONE_E164}`} className="inline-flex items-center rounded-xl bg-gradient-to-r from-[#d4af37] to-[#c5a467] px-4 py-2 text-sm font-bold text-[#0e0e0e] no-underline shadow-[0_8px_22px_rgba(212,175,55,0.18)]">Call {FIRM_PHONE_DISPLAY}</a>
         </div>

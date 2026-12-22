@@ -10,7 +10,10 @@
     "optimize:logo": "node scripts/optimize-logo.js",
     "optimize:hero": "node scripts/optimize-hero.js",
     "test": "playwright test",
-    "test:server": "playwright test --project=server"
+    "test:server": "playwright test --project=server",
+    "verify:quick": "bash scripts/verify.sh quick",
+    "verify": "bash scripts/verify.sh full",
+    "start:qa": "bash scripts/start-qa.sh"
   },
   "dependencies": {
     "@sentry/nextjs": "^10.78.0",
@@ -28,6 +31,7 @@
     }
   },
   "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
     "@eslint/eslintrc": "^3",
     "@playwright/test": "^1.64.1",
     "@tailwindcss/postcss": "^4",

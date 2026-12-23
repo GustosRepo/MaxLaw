@@ -1,10 +1,10 @@
 ## Review status
 
-Prepared December 22, 2026, for Corrina Esquivel and Marc Saggese. Revised copy received from Corrina Esquivel on December 23, 2026. Unpublished.
+Prepared December 22, 2026, for Corrina Esquivel and Marc Saggese. Revised copy received from Corrina Esquivel on December 23, 2026. Gus authorized publication on December 23, 2026.
 
 Sources rechecked December 23, 2026. The hypothetical involves two drivers going straight through a Las Vegas intersection with ordinary operating signals. The red-light discussion concerns straight-through traffic. NRS 484B.307(8)(a) also specifies where to stop and refers to exceptions for turns.
 
-Before publication, confirm the unmatched closing parenthesis after the first statute link. The “image” text after NRS 41.141(1)–(2) came with a private Gmail attachment link. Its destination is omitted here. Confirm whether to use the [public statute](https://www.leg.state.nv.us/NRS/NRS-041.html#NRS041Sec141) instead.
+Gus approved balancing the first citation’s parentheses and replacing the email image link with the Nevada Legislature link on NRS 41.141.
 
 ## SEO metadata for review
 
@@ -28,7 +28,7 @@ Can you still pursue an injury claim? Yes. A Las Vegas car accident lawyer can s
 
 Suppose traffic slowed as you crossed Maryland Parkway. You entered the intersection on a green light but were still crossing when the SUV driver’s light turned green. Could the SUV driver proceed while you were still in the intersection?
 
-Under Nevada law, a driver facing a circular green light may proceed but must yield to other vehicles and pedestrians lawfully within the intersection or an adjacent crosswalk when the signal is exhibited. In other words, the SUV driver’s green light would not automatically establish that you were at fault if you had already lawfully entered the intersection and were still crossing when the signal changed. NRS 484B.307(2)(a) [https://www.leg.state.nv.us/NRS/NRS-484B.html#NRS484BSec307](https://www.leg.state.nv.us/NRS/NRS-484B.html#NRS484BSec307))
+Under Nevada law, a driver facing a circular green light may proceed but must yield to other vehicles and pedestrians lawfully within the intersection or an adjacent crosswalk when the signal is exhibited. In other words, the SUV driver’s green light would not automatically establish that you were at fault if you had already lawfully entered the intersection and were still crossing when the signal changed. NRS 484B.307(2)(a) ([https://www.leg.state.nv.us/NRS/NRS-484B.html#NRS484BSec307](https://www.leg.state.nv.us/NRS/NRS-484B.html#NRS484BSec307))
 
 Now suppose the SUV entered the intersection while its light was still red. A driver facing a steady red signal must stop before entering the intersection and remain stopped until the green signal appears. Footage showing the SUV approaching and entering the intersection could help establish whether the driver ran the red light. NRS 484B.307(8)(a) ([https://www.leg.state.nv.us/NRS/NRS-484B.html#NRS484BSec307](https://www.leg.state.nv.us/NRS/NRS-484B.html#NRS484BSec307))
 
@@ -44,7 +44,7 @@ If someone offers you video, ask them to preserve the full recording promptly. A
 
 ## What If the Other Driver Says I Was Partly at Fault?
 
-Suppose the SUV driver says you were speeding or entered the intersection too late. Under Nevada law, you can still recover damages if your percentage of fault is not greater than the negligence of the other driver or the combined negligence of multiple defendants. However, if your fault is greater than the other driver's fault, or the combined fault of multiple defendants, you cannot recover damages. If you are entitled to recover, your damages are reduced in proportion to your percentage of fault. NRS 41.141(1)–(2)image
+Suppose the SUV driver says you were speeding or entered the intersection too late. Under Nevada law, you can still recover damages if your percentage of fault is not greater than the negligence of the other driver or the combined negligence of multiple defendants. However, if your fault is greater than the other driver's fault, or the combined fault of multiple defendants, you cannot recover damages. If you are entitled to recover, your damages are reduced in proportion to your percentage of fault. [NRS 41.141(1)–(2)](https://www.leg.state.nv.us/NRS/NRS-041.html#NRS041Sec141)
 
 ## What Should I Bring to a Consultation?
 

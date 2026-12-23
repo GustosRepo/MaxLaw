@@ -1,3 +1,4 @@
+import { AHREFS_SITE_ID } from '../src/lib/ahrefs-site';
 import { test, expect, type Page } from '@playwright/test';
 
 async function fillInquiry(page: Page, press = false) {
@@ -32,12 +33,13 @@ test.beforeEach(async ({ page }) => {
 
 test('footer credit uses its visible text as its accessible name', async ({ page, isMobile }) => {
   await page.goto('/');
-  const credit = page.locator('footer a[href="https://code-werx.com"]');
+  const credits = page.locator('footer a[href="https://code-werx.com"]');
   if (isMobile) {
     await expect(page.locator('footer a[href^="tel:"]')).toBeVisible();
-    await expect(credit).toHaveCount(0);
+    await expect(credits).toHaveCount(0);
     await page.setViewportSize({ width: 844, height: 390 });
   }
+  const credit = credits.filter({ visible: true });
   await expect(credit).toHaveCount(1);
   await expect(credit).toBeVisible();
   await expect(credit).toHaveText('Made by Code Werx');
@@ -45,6 +47,11 @@ test('footer credit uses its visible text as its accessible name', async ({ page
 });
 
 test('Reject blocks analytics/chat and contact remains usable', async ({ page }) => {
+  const monitoring: string[] = [];
+  page.on('request', request => {
+    const url = new URL(request.url());
+    if (url.pathname.startsWith('/monitoring') || url.hostname.endsWith('.sentry.io')) monitoring.push(url.hostname);
+  });
   await page.goto('/contact');
   const analyticsAndChat = page.locator('script[src*="googletagmanager"],script[src*="analytics.ahrefs.com"],script[src*="apexchat"]');
   await page.getByRole('button', { name: 'Reject', exact: true }).click();
@@ -58,6 +65,7 @@ test('Reject blocks analytics/chat and contact remains usable', async ({ page })
   await form.getByRole('button', { name: 'Request a free consultation' }).click();
   await expect(form.getByRole('status')).toContainText('received your inquiry');
   expect(await page.evaluate(() => window.dataLayer?.length || 0)).toBe(0);
+  expect(monitoring).toEqual([]);
 });
 
 test('Ahrefs loads with consent and reports only the page path', async ({ page, baseURL }) => {
@@ -86,7 +94,7 @@ test('Ahrefs loads with consent and reports only the page path', async ({ page, 
   await page.getByRole('button', { name: 'Accept', exact: true }).click();
   await expect(script).toHaveCount(1);
   await expect(script).toHaveAttribute('async', '');
-  await expect(script).toHaveAttribute('data-key', 'qFRUo4ZbMGsk8I3K4KP+IA');
+  await expect(script).toHaveAttribute('data-key', AHREFS_SITE_ID);
   await expect(script).toHaveAttribute('data-no-pageview-auto', '');
   await expect.poll(() => pageViews).toEqual([`${baseURL}/contact`]);
 

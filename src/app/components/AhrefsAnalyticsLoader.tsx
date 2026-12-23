@@ -1,11 +1,11 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import { AHREFS_SITE_ID } from '../../lib/ahrefs-site';
 import { usePathname } from 'next/navigation';
 import { CONSENT_EVENT, CONSENT_KEY, getConsentChoice } from '../../lib/consent';
 
 const AHREFS_SRC = 'https://analytics.ahrefs.com/analytics.js';
-const AHREFS_KEY = 'qFRUo4ZbMGsk8I3K4KP+IA';
 
 declare global {
   interface Window {
@@ -45,7 +45,7 @@ export default function AhrefsAnalyticsLoader() {
       }
 
       if (existing) {
-        existing.dataset.key = AHREFS_KEY;
+        existing.dataset.key = AHREFS_SITE_ID;
         trackPage(existing);
         return;
       }
@@ -53,7 +53,7 @@ export default function AhrefsAnalyticsLoader() {
       const script = document.createElement('script');
       script.src = AHREFS_SRC;
       script.async = true;
-      script.dataset.key = AHREFS_KEY;
+      script.dataset.key = AHREFS_SITE_ID;
       script.setAttribute('data-no-pageview-auto', '');
       script.addEventListener('load', () => trackPage(script), { once: true });
       script.addEventListener('error', () => script.remove(), { once: true });

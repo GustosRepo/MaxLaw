@@ -1,6 +1,6 @@
 # Article delivery and review tracker
 
-Updated December 21, 2026. Article numbers follow the correspondence with Marc. Draft filenames use a separate numbering sequence.
+Updated December 23, 2026. Article numbers follow the correspondence with Marc. Draft filenames use a separate numbering sequence.
 
 | Article date | Article # | Working copy | Delivery to Marc | LexisNexis review request | Submission confirmed | Revised copy received | Marc’s approval | Publication |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ Updated December 21, 2026. Article numbers follow the correspondence with Marc. 
 | Dec 18, 2026 | — | [Can the Body Shop Charge More Than the Estimate After a Las Vegas Crash?](2026-12-18-las-vegas-repair-estimate.md) | Marc copied on Corrina’s Dec 18 reply | — | — | [Received from Corrina Dec 18](2026-12-18-las-vegas-repair-estimate.md) | No separate reply recorded | Unpublished |
 | Dec 18, 2026 | — | [Was I Allowed to Cross When the Hand Was Flashing in a Las Vegas Crosswalk?](2026-12-18-las-vegas-crosswalk-countdown.md) | Draft prepared | — | — | — | — | Unpublished |
 | Dec 21, 2026 | — | [Is Leaving a Note Enough If I Hit a Parked Car in Las Vegas?](2026-12-21-las-vegas-parked-car.md) | Marc copied on Corrina’s Dec 21 reply | — | — | [Received from Corrina Dec 21](2026-12-21-las-vegas-parked-car.md) | No separate reply recorded | Unpublished |
+| Dec 22, 2026 | — | [Who’s at Fault in a Las Vegas T-Bone Crash If We Both Say We Had a Green Light?](2026-12-22-las-vegas-t-bone-crash.md) | Delivery unconfirmed | — | — | [Received from Corrina Dec 23](2026-12-22-las-vegas-t-bone-crash.md) | No separate reply recorded | Unpublished |
 
 Marc withdrew the [recorded-statement draft](withdrawn/2026-12-09-recorded-statement-car-accident.md) from the December 9 slot.
 

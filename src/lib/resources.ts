@@ -154,4 +154,31 @@ export const tBoneCrashGuide = {
   dateLabel: 'December 22, 2026',
 }
 
-export const resourceGuides = [tBoneCrashGuide, parkedCarGuide, repairEstimateGuide, collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const drivewayCrashGuide = {
+  path: `${RESOURCES_PATH}/las-vegas-driveway-crash`,
+  title: 'Who Had the Right of Way When a Driver Waved a Car Out of a Las Vegas Driveway?',
+  seoTitle: 'Las Vegas Driveway Crashes and the Right of Way',
+  description: 'Another driver waved a car out of a Las Vegas driveway and it hit you. Learn who had to yield and what a witness or doorbell camera could show.',
+  date: '2026-12-26',
+  dateLabel: 'December 26, 2026',
+}
+
+export const fallingTruckCargoGuide = {
+  path: `${RESOURCES_PATH}/las-vegas-falling-truck-cargo`,
+  title: 'Can I Make a Claim If I Swerved to Miss a Ladder That Fell Off a Truck in Las Vegas?',
+  seoTitle: 'Injured by Falling Truck Cargo in Las Vegas?',
+  description: 'You swerved to miss a ladder on I-15 and hit a barrier. Learn what Nevada requires and how to show which truck lost the load, even without contact.',
+  date: '2026-12-26',
+  dateLabel: 'December 26, 2026',
+}
+
+export const carSeatAfterCrashGuide = {
+  path: `${RESOURCES_PATH}/las-vegas-car-seat-after-crash`,
+  title: 'Can I Use My Child’s Car Seat Again After a Las Vegas Crash?',
+  seoTitle: 'Do I Need a New Car Seat After a Las Vegas Crash?',
+  description: 'Your child’s car seat looks fine after a Las Vegas crash. Check the five conditions for a minor crash, the seat manual and what to save for your claim.',
+  date: '2026-12-26',
+  dateLabel: 'December 26, 2026',
+}
+
+export const resourceGuides = [carSeatAfterCrashGuide, fallingTruckCargoGuide, drivewayCrashGuide, tBoneCrashGuide, parkedCarGuide, repairEstimateGuide, collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

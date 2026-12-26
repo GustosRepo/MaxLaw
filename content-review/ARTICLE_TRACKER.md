@@ -1,6 +1,6 @@
 # Article delivery and review tracker
 
-Updated December 23, 2026. Article numbers follow the correspondence with Marc. Draft filenames use a separate numbering sequence.
+Updated December 26, 2026. Article numbers follow the correspondence with Marc. Draft filenames use a separate numbering sequence.
 
 | Article date | Article # | Working copy | Delivery to Marc | LexisNexis review request | Submission confirmed | Revised copy received | Marc’s approval | Publication |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,10 @@ Updated December 23, 2026. Article numbers follow the correspondence with Marc. 
 | Dec 18, 2026 | — | [Can the Body Shop Charge More Than the Estimate After a Las Vegas Crash?](2026-12-18-las-vegas-repair-estimate.md) | Marc copied on Corrina’s Dec 18 reply | — | — | [Received from Corrina Dec 18](2026-12-18-las-vegas-repair-estimate.md) | No separate reply recorded | Unpublished |
 | Dec 18, 2026 | — | [Was I Allowed to Cross When the Hand Was Flashing in a Las Vegas Crosswalk?](2026-12-18-las-vegas-crosswalk-countdown.md) | Draft prepared | — | — | — | — | Unpublished |
 | Dec 21, 2026 | — | [Is Leaving a Note Enough If I Hit a Parked Car in Las Vegas?](2026-12-21-las-vegas-parked-car.md) | Marc copied on Corrina’s Dec 21 reply | — | — | [Received from Corrina Dec 21](2026-12-21-las-vegas-parked-car.md) | No separate reply recorded | Unpublished |
-| Dec 22, 2026 | — | [Who’s at Fault in a Las Vegas T-Bone Crash If We Both Say We Had a Green Light?](2026-12-22-las-vegas-t-bone-crash.md) | Delivery unconfirmed | — | — | [Received from Corrina Dec 23](2026-12-22-las-vegas-t-bone-crash.md) | No separate reply recorded | Unpublished |
+| Dec 22, 2026 | — | [Who’s at Fault in a Las Vegas T-Bone Crash If We Both Say We Had a Green Light?](2026-12-22-las-vegas-t-bone-crash.md) | Delivery unconfirmed | — | — | [Received from Corrina Dec 23](2026-12-22-las-vegas-t-bone-crash.md) | Approval confirmed by Gus Dec 23 | [Published Dec 23](https://www.maxlawnv.com/resources/las-vegas-t-bone-crash) |
+| Dec 23, 2026 | — | [Who Had the Right of Way When a Driver Waved a Car Out of a Las Vegas Driveway?](2026-12-23-las-vegas-driveway-crash.md) | Draft prepared | — | — | [Corrina’s revision added Dec 26](2026-12-23-las-vegas-driveway-crash.md) | — | [Published Dec 26](https://www.maxlawnv.com/resources/las-vegas-driveway-crash) with Gus’s authorization |
+| Dec 24, 2026 | — | [Can I Make a Claim If I Swerved to Miss a Ladder That Fell Off a Truck in Las Vegas?](2026-12-24-las-vegas-falling-truck-cargo.md) | Draft prepared | — | — | [Corrina’s revision added Dec 26](2026-12-24-las-vegas-falling-truck-cargo.md) | — | [Published Dec 26](https://www.maxlawnv.com/resources/las-vegas-falling-truck-cargo) with Gus’s authorization |
+| Dec 25, 2026 | — | [Can I Use My Child’s Car Seat Again After a Las Vegas Crash?](2026-12-25-las-vegas-car-seat-after-crash.md) | Draft prepared | — | — | [Corrina’s revision added Dec 26](2026-12-25-las-vegas-car-seat-after-crash.md) | — | [Published Dec 26](https://www.maxlawnv.com/resources/las-vegas-car-seat-after-crash) with Gus’s authorization |
 
 Marc withdrew the [recorded-statement draft](withdrawn/2026-12-09-recorded-statement-car-accident.md) from the December 9 slot.
 

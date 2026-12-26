@@ -145,4 +145,13 @@ export const parkedCarGuide = {
   dateLabel: 'December 21, 2026',
 }
 
-export const resourceGuides = [parkedCarGuide, repairEstimateGuide, collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const tBoneCrashGuide = {
+  path: `${RESOURCES_PATH}/las-vegas-t-bone-crash`,
+  title: 'Who’s at Fault in a Las Vegas T-Bone Crash If We Both Say We Had a Green Light?',
+  seoTitle: 'Las Vegas T-Bone Accidents When Both Drivers Claim Green',
+  description: 'Injured in a Las Vegas T-bone crash? Learn how a car accident lawyer can check who had the green light and what shared fault could mean for your claim.',
+  date: '2026-12-22',
+  dateLabel: 'December 22, 2026',
+}
+
+export const resourceGuides = [tBoneCrashGuide, parkedCarGuide, repairEstimateGuide, collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

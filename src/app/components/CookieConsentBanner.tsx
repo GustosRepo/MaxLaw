@@ -41,7 +41,7 @@ export default function CookieConsentBanner() {
         <div className="max-w-3xl text-sm text-white/80">
           <p className="font-semibold text-white">Cookie preferences</p>
           <p className="mt-1">
-            With your permission, we load analytics and live chat. You can change this choice using Cookie preferences in the footer. The contact form and phone links work either way. See our{' '}
+            With your permission, we load analytics, live chat, and error monitoring that may record a replay of your visit. You can change this choice using Cookie preferences in the footer. The contact form and phone links work either way. See our{' '}
             <Link href="/privacy-policy" className="text-[#d4af37] underline underline-offset-2">Privacy Policy</Link>.
           </p>
         </div>

@@ -1,0 +1,66 @@
+{
+  "pages": [
+    "/",
+    "/contact",
+    "/practice",
+    "/about",
+    "/privacy-policy",
+    "/resources"
+  ],
+  "consent": {
+    "page": "/",
+    "accept": "button:text-is(\"Accept\")",
+    "decline": "button:text-is(\"Reject\")",
+    "reopen": "button:text-is(\"Cookie preferences\")",
+    "trackerHosts": [
+      "googletagmanager.com",
+      "google-analytics.com",
+      "analytics.ahrefs.com",
+      "apexchat.net"
+    ]
+  },
+  "privacy": {
+    "decisions": {
+      "local:maxlaw-cookie-consent": {
+        "policy": "necessary",
+        "purpose": "Remember consent and withdrawal."
+      },
+      "local:diag": {
+        "policy": "necessary",
+        "purpose": "Remember an explicitly enabled diagnostics view."
+      },
+      "local:lite": {
+        "policy": "necessary",
+        "purpose": "Remember the selected simplified view."
+      },
+      "local:lite-nav": {
+        "policy": "necessary",
+        "purpose": "Remember navigation preference in simplified view."
+      },
+      "host:www.google.com": {
+        "policy": "necessary",
+        "purpose": "Requested office map or contact form CAPTCHA."
+      },
+      "host:www.googletagmanager.com": {
+        "policy": "opt-in",
+        "purpose": "Page measurement following consent."
+      },
+      "host:analytics.ahrefs.com": {
+        "policy": "opt-in",
+        "purpose": "Page analytics following consent."
+      },
+      "host:www.apexchat.net": {
+        "policy": "opt-in",
+        "purpose": "Optional chat following consent."
+      },
+      "package:@sentry/nextjs": {
+        "policy": "opt-in",
+        "purpose": "Browser diagnostics and sampled session replay after acceptance. Server monitoring is configured separately."
+      },
+      "package:@vercel/analytics": {
+        "policy": "opt-in",
+        "purpose": "Optional measurement only after consent. No active import found."
+      }
+    }
+  }
+}

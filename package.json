@@ -10,14 +10,17 @@
     "optimize:logo": "node scripts/optimize-logo.js",
     "optimize:hero": "node scripts/optimize-hero.js",
     "test": "playwright test",
-    "test:server": "playwright test --project=server"
+    "test:server": "playwright test --project=server",
+    "verify:quick": "bash scripts/verify.sh quick",
+    "verify": "bash scripts/verify.sh full",
+    "start:qa": "bash scripts/start-qa.sh"
   },
   "dependencies": {
     "@sentry/nextjs": "^10.78.0",
     "@types/nodemailer": "^7.0.1",
     "@vercel/analytics": "^1.5.0",
-    "framer-motion": "^12.23.12",
-    "next": "^16.4.5",
+    "framer-motion": "^15.0.3",
+    "next": "^16.5.3",
     "nodemailer": "^10.3.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
@@ -28,6 +31,7 @@
     }
   },
   "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
     "@eslint/eslintrc": "^3",
     "@playwright/test": "^1.64.1",
     "@tailwindcss/postcss": "^4",

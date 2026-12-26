@@ -9,8 +9,8 @@ export default defineConfig({
   use: { baseURL: 'http://127.0.0.1:3100', trace: 'retain-on-failure' },
   projects: [
     { name: 'server', testMatch: ['**/contact-server.spec.ts', '**/seo-migration.spec.ts'] },
-    { name: 'desktop', testMatch: '**/website.spec.ts', use: { ...devices['Desktop Chrome'] } },
-    { name: 'mobile', testMatch: '**/website.spec.ts', use: { ...devices['iPhone 13'], defaultBrowserType: 'chromium' } },
+    { name: 'desktop', testMatch: ['**/website.spec.ts', '**/accessibility.spec.ts'], use: { ...devices['Desktop Chrome'] } },
+    { name: 'mobile', testMatch: ['**/website.spec.ts', '**/accessibility.spec.ts'], use: { ...devices['iPhone 13'], defaultBrowserType: 'chromium' } },
   ],
   webServer: {
     command: 'npm run start -- --hostname 127.0.0.1 --port 3100',

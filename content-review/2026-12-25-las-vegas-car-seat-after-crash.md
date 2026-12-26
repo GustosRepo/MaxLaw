@@ -1,6 +1,6 @@
 ## Review status
 
-Prepared December 23, 2026, for Corrina Esquivel and Marc Saggese. Article date December 25, 2026. Corrina Esquivel’s revised copy was added December 26, 2026. Gus authorized publication on December 26, 2026.
+Prepared December 23, 2026, for Corrina Esquivel and Marc Saggese. Article date December 25, 2026. Corrina Esquivel’s revised copy was added December 26, 2026. Gus authorized publication on December 26, 2026. Published December 26, 2026.
 
 Sources checked December 23, 2026. The hypothetical involves a family passenger car and a four-year-old who is 40 inches tall. The article distinguishes NHTSA’s crash guidance from Nevada’s restraint requirements. No insurance reimbursement is assumed.
 

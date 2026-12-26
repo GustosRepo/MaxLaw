@@ -1,6 +1,6 @@
 ## Review status
 
-Prepared December 22, 2026, for Corrina Esquivel and Marc Saggese. Revised copy received from Corrina Esquivel on December 23, 2026. Gus authorized publication on December 23, 2026.
+Prepared December 22, 2026, for Corrina Esquivel and Marc Saggese. Revised copy received from Corrina Esquivel on December 23, 2026. Gus authorized publication on December 23, 2026. Published December 23, 2026.
 
 Sources rechecked December 23, 2026. The hypothetical involves two drivers going straight through a Las Vegas intersection with ordinary operating signals. The red-light discussion concerns straight-through traffic. NRS 484B.307(8)(a) also specifies where to stop and refers to exceptions for turns.
 

@@ -1,6 +1,6 @@
 ## Review status
 
-Prepared December 23, 2026, for Corrina Esquivel and Marc Saggese. Article date December 24, 2026. Corrina Esquivel’s revised copy was added December 26, 2026. Gus authorized publication on December 26, 2026.
+Prepared December 23, 2026, for Corrina Esquivel and Marc Saggese. Article date December 24, 2026. Corrina Esquivel’s revised copy was added December 26, 2026. Gus authorized publication on December 26, 2026. Published December 26, 2026.
 
 Sources checked December 23, 2026. This hypothetical concerns a ladder carried on a work truck on I-15. It addresses Nevada’s general load requirements without assuming a particular commercial carrier classification or federal rule.
 

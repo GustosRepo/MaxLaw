@@ -1,6 +1,6 @@
 ## Review status
 
-Prepared December 23, 2026, for Corrina Esquivel and Marc Saggese. Corrina Esquivel’s revised copy was added December 26, 2026. Gus authorized publication on December 26, 2026.
+Prepared December 23, 2026, for Corrina Esquivel and Marc Saggese. Corrina Esquivel’s revised copy was added December 26, 2026. Gus authorized publication on December 26, 2026. Published December 26, 2026.
 
 Sources checked December 23, 2026. The example assumes a privately owned residential driveway and a public street dedicated to a public authority, with no traffic officer or signal controlling the exit. The crash is hypothetical.
 

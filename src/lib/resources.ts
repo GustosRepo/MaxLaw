@@ -181,4 +181,13 @@ export const carSeatAfterCrashGuide = {
   dateLabel: 'December 26, 2026',
 }
 
-export const resourceGuides = [carSeatAfterCrashGuide, fallingTruckCargoGuide, drivewayCrashGuide, tBoneCrashGuide, parkedCarGuide, repairEstimateGuide, collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const faultAcceptedGuide = {
+  path: `${RESOURCES_PATH}/car-accident-lawyer-after-fault-accepted`,
+  title: 'Do I Need a Las Vegas Car Accident Lawyer If the Other Driver’s Insurance Already Accepted Fault?',
+  seoTitle: 'Do I Need a Las Vegas Car Accident Lawyer If Fault Is Clear?',
+  description: 'The other driver’s insurer accepted fault, but you’re still in treatment and missing work. Learn what a Las Vegas car accident lawyer can check before you settle.',
+  date: '2026-12-28',
+  dateLabel: 'December 28, 2026',
+}
+
+export const resourceGuides = [faultAcceptedGuide, carSeatAfterCrashGuide, fallingTruckCargoGuide, drivewayCrashGuide, tBoneCrashGuide, parkedCarGuide, repairEstimateGuide, collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

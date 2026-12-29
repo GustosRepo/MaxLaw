@@ -51,4 +51,4 @@ A repair estimate might identify damage to the “right rear door” without sho
 Photograph the car seat’s model label, save the manufacturer’s replacement instructions, and keep the receipt for the replacement seat. Ask your auto insurer what documentation it needs to evaluate the expense under your policy. If you’re unsure whether the seat can be reused, contact the manufacturer before using it again.
 
 If you or your child was injured in a crash, call the Law Offices of Saggese & Associates at (702) 778-8883 (tel:+17027788883) to speak with a Las Vegas car accident lawyer (https://www.maxlawnv.com/practice/car-accidents).
-<!-- END PROPOSED ARTICLE -->
+to

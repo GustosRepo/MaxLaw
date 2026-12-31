@@ -195,8 +195,26 @@ export const underinsuredDriverGuide = {
   title: 'Can I Still Use My Underinsured Motorist Coverage If We Both Have $25,000 Limits?',
   seoTitle: 'Can I Use UIM If Both Drivers Have $25,000 Limits in Nevada?',
   description: 'The other driver’s insurer offered $25,000 after a Las Vegas crash. See how your own underinsured motorist coverage could help even if its limit is also $25,000.',
-  date: '2026-12-30',
-  dateLabel: 'December 30, 2026',
+  date: '2026-12-31',
+  dateLabel: 'December 31, 2026',
 }
 
-export const resourceGuides = [underinsuredDriverGuide, faultAcceptedGuide, carSeatAfterCrashGuide, fallingTruckCargoGuide, drivewayCrashGuide, tBoneCrashGuide, parkedCarGuide, repairEstimateGuide, collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const sharedFaultGuide = {
+  path: `${RESOURCES_PATH}/las-vegas-50-50-fault`,
+  title: 'Can I Still Recover Money If the Other Driver’s Insurer Says a Las Vegas Crash Was 50/50?',
+  seoTitle: 'Can I Recover After a 50/50 Las Vegas Car Crash?',
+  description: 'The other driver’s insurer puts half the blame on you. See how to check a $12,000 offer and why the difference between 50% and 51% matters in Nevada.',
+  date: '2026-12-31',
+  dateLabel: 'December 31, 2026',
+}
+
+export const ridesharePassengerGuide = {
+  path: `${RESOURCES_PATH}/las-vegas-rideshare-passenger`,
+  title: 'I Was Hurt in a Las Vegas Uber or Lyft on New Year’s Eve. Whose Insurance Covers Me?',
+  seoTitle: 'Uber or Lyft Passenger Injuries on New Year’s Eve in Las Vegas',
+  description: 'A friend booked the ride and you were hurt. Learn what the trip receipt can show and which driver’s insurance may cover your injuries.',
+  date: '2026-12-31',
+  dateLabel: 'December 31, 2026',
+}
+
+export const resourceGuides = [ridesharePassengerGuide, sharedFaultGuide, underinsuredDriverGuide, faultAcceptedGuide, carSeatAfterCrashGuide, fallingTruckCargoGuide, drivewayCrashGuide, tBoneCrashGuide, parkedCarGuide, repairEstimateGuide, collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

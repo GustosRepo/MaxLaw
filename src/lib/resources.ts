@@ -190,4 +190,13 @@ export const faultAcceptedGuide = {
   dateLabel: 'December 28, 2026',
 }
 
-export const resourceGuides = [faultAcceptedGuide, carSeatAfterCrashGuide, fallingTruckCargoGuide, drivewayCrashGuide, tBoneCrashGuide, parkedCarGuide, repairEstimateGuide, collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]
+export const underinsuredDriverGuide = {
+  path: `${RESOURCES_PATH}/las-vegas-underinsured-driver`,
+  title: 'Can I Still Use My Underinsured Motorist Coverage If We Both Have $25,000 Limits?',
+  seoTitle: 'Can I Use UIM If Both Drivers Have $25,000 Limits in Nevada?',
+  description: 'The other driver’s insurer offered $25,000 after a Las Vegas crash. See how your own underinsured motorist coverage could help even if its limit is also $25,000.',
+  date: '2026-12-30',
+  dateLabel: 'December 30, 2026',
+}
+
+export const resourceGuides = [underinsuredDriverGuide, faultAcceptedGuide, carSeatAfterCrashGuide, fallingTruckCargoGuide, drivewayCrashGuide, tBoneCrashGuide, parkedCarGuide, repairEstimateGuide, collisionDeductibleGuide, totalLossOfferGuide, insuranceLimitsGuide, chainReactionGuide, sideswipeGuide, leftTurnGuide, crashCameraGuide, carAccidentFeesGuide, lostWagesGuide, hitAndRunGuide, rentalCarGuide, truckAccidentEvidenceGuide, carAccidentMedicalBillsGuide, carAccidentReportGuide, rearEndCollisionGuide]

@@ -1,6 +1,6 @@
 # Article delivery and review tracker
 
-Updated December 28, 2026. Article numbers follow the correspondence with Marc. Draft filenames use a separate numbering sequence.
+Updated December 30, 2026. Article numbers follow the correspondence with Marc. Draft filenames use a separate numbering sequence.
 
 | Article date | Article # | Working copy | Delivery to Marc | LexisNexis review request | Submission confirmed | Revised copy received | Marc’s approval | Publication |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,7 @@ Updated December 28, 2026. Article numbers follow the correspondence with Marc. 
 | Dec 24, 2026 | — | [Can I Make a Claim If I Swerved to Miss a Ladder That Fell Off a Truck in Las Vegas?](2026-12-24-las-vegas-falling-truck-cargo.md) | Draft prepared | — | — | [Corrina’s revision added Dec 26](2026-12-24-las-vegas-falling-truck-cargo.md) | — | [Published Dec 26](https://www.maxlawnv.com/resources/las-vegas-falling-truck-cargo) with Gus’s authorization |
 | Dec 25, 2026 | — | [Can I Use My Child’s Car Seat Again After a Las Vegas Crash?](2026-12-25-las-vegas-car-seat-after-crash.md) | Draft prepared | — | — | [Corrina’s revision added Dec 26](2026-12-25-las-vegas-car-seat-after-crash.md) | — | [Published Dec 26](https://www.maxlawnv.com/resources/las-vegas-car-seat-after-crash) with Gus’s authorization |
 | Dec 28, 2026 | — | [Do I Need a Las Vegas Car Accident Lawyer If the Other Driver’s Insurance Already Accepted Fault?](2026-12-28-car-accident-lawyer-after-fault-accepted.md) | Delivery unconfirmed | — | — | [Received from Corrina Dec 28](2026-12-28-car-accident-lawyer-after-fault-accepted.md) | — | [Published Dec 28](https://www.maxlawnv.com/resources/car-accident-lawyer-after-fault-accepted) with Gus’s authorization |
+| Dec 29, 2026 | — | [Can I Still Use My Underinsured Motorist Coverage If We Both Have $25,000 Limits?](2026-12-29-las-vegas-underinsured-driver.md) | Delivery unconfirmed | — | — | [Received from Corrina Dec 30](2026-12-29-las-vegas-underinsured-driver.md) | No separate reply recorded | [Published Dec 30](https://www.maxlawnv.com/resources/las-vegas-underinsured-driver) with Gus’s authorization |
 
 Marc withdrew the [recorded-statement draft](withdrawn/2026-12-09-recorded-statement-car-accident.md) from the December 9 slot.
 
